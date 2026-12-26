@@ -50,48 +50,6 @@ section{display:none;padding:26px 0 54px}section.on{display:block}
 @media(max-width:820px){.d3wrap{grid-template-columns:1fr}.summary{padding:28px 24px}}
 @media(max-width:560px){.card1,.card2,.card3{height:198px}}
 
-/* Branch Offices */
-.branch{max-width:1240px;margin:10px auto 0;padding:30px 18px 60px}
-.bswitch{display:flex;gap:10px;justify-content:center;margin:18px 0 22px;flex-wrap:wrap}
-.bswitch button{border:1px solid #d5dbe8;background:#fff;color:#172653;padding:11px 20px;border-radius:999px;font-weight:700;cursor:pointer;font-family:inherit}
-.bswitch button.on{background:#172653;color:#fff}
-.bpanel{display:none}.bpanel.on{display:block}
-.b1{display:grid;grid-template-columns:1fr 1.15fr;gap:20px;align-items:center;background:linear-gradient(135deg,#eef4ff,#fff 55%,#eaf1ff);border:1px solid #e3e8f2;border-radius:26px;padding:42px;position:relative;overflow:hidden}
-.b1:before{content:"";position:absolute;inset:auto -10% -55% -10%;height:220px;background:radial-gradient(ellipse at center,rgba(23,38,83,.10),transparent 65%)}
-.bpill{display:inline-flex;gap:7px;align-items:center;background:#fff;border-radius:999px;padding:8px 16px;font-size:11px;font-weight:800;letter-spacing:2.5px;box-shadow:0 6px 18px rgba(23,38,83,.08)}
-.bpill i{color:#ed1c2e;font-style:normal}
-.b1 h2,.b2head h2{font-size:clamp(32px,5vw,54px);line-height:1.15;margin:18px 0 12px;color:#101c3d}
-.b1 h2 span,.b2head h2 span{color:#ed1c2e}
-.blead{color:#43536f;line-height:1.75;max-width:460px}
-.bstats{display:flex;gap:34px;margin-top:30px;position:relative;z-index:2}
-.bstats div+div{border-left:1px solid #cfd9ec;padding-left:34px}
-.bstats b{font-size:42px;color:#172653}.bstats small{display:block;letter-spacing:2px;font-size:10px;font-weight:800;color:#5b6b8c;margin-top:4px}
-.orbit{position:relative;min-height:520px;z-index:2}
-.orbit:before,.orbit:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid #c7d6f2;border-radius:50%}
-.orbit:before{width:380px;height:380px}.orbit:after{width:500px;height:500px;border-style:dotted}
-.tower{position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);width:150px;filter:drop-shadow(0 22px 22px rgba(23,38,83,.22))}
-.podium{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);width:230px;height:34px;background:linear-gradient(#fff,#dbe7fb);border-radius:50%;box-shadow:0 14px 24px rgba(23,38,83,.16)}
-.opill{position:absolute;z-index:3;background:#fff;border-radius:999px;padding:9px 15px 9px 12px;display:flex;gap:9px;align-items:center;text-decoration:none;color:#172653;box-shadow:0 10px 26px rgba(23,38,83,.12);font-size:14px;line-height:1.2;transition:.25s}
-.opill:hover{transform:translateY(-3px);box-shadow:0 16px 30px rgba(237,28,46,.18)}
-.opill .ic{color:#2456c8;font-weight:800}.opill small{display:block;color:#7c8aa8;font-size:11px;margin-top:2px}
-.opill.head{background:#172653;color:#fff;left:50%;bottom:86px;transform:translateX(-50%);padding:12px 20px}
-.opill.head small{color:#c9d3ea}.opill.head:hover{transform:translateX(-50%) translateY(-3px)}
-.p-rawdah{left:50%;top:0;transform:translateX(-50%)}.p-rawdah:hover{transform:translateX(-50%) translateY(-3px)}
-.p-jubail{left:2%;top:18%}.p-haraj{right:0;top:18%}.p-jeddah{left:0;top:46%}.p-crystal{right:0;top:46%}
-.p-jaradiyah{left:4%;bottom:4%}.p-aziziyah{right:2%;bottom:4%}
-.b2{background:#101c3d;border-radius:26px;padding:42px;color:#fff;position:relative;overflow:hidden}
-.b2:before{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-220px;top:-260px;box-shadow:0 0 0 70px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.02)}
-.b2head{position:relative;z-index:2;text-align:center;max-width:720px;margin:auto}
-.b2head h2{color:#fff}.b2head p{color:#c9d3ea;line-height:1.75}
-.bgrid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
-.bcard{background:#fff;color:#172653;border-radius:18px;padding:20px;text-decoration:none;transition:.25s;border-top:4px solid #ed1c2e}
-.bcard:hover{transform:translateY(-5px)}
-.bcard .pin{width:40px;height:40px;border-radius:12px;background:#fff0f1;color:#ed1c2e;display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:13px}
-.bcard h3{font-size:17px;line-height:1.35}.bcard p{color:#5b6b8c;font-size:13px;line-height:1.6;margin:7px 0 13px;min-height:42px}
-.bcard .num{font-weight:800;color:#172653;display:flex;align-items:center;gap:8px}.bcard .num i{width:25px;height:25px;border-radius:50%;background:#25d366;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:13px}
-.headtag{display:inline-block;background:#ed1c2e;color:#fff;font-size:10px;letter-spacing:1.5px;font-weight:800;padding:4px 9px;border-radius:999px;margin-bottom:9px}
-@media(max-width:900px){.b1{grid-template-columns:1fr;padding:30px 20px}.orbit{min-height:500px}.bgrid{grid-template-columns:repeat(2,1fr)}.b2{padding:32px 18px}}
-@media(max-width:560px){.bgrid{grid-template-columns:1fr}.orbit{min-height:470px}.orbit:before{width:300px;height:300px}.orbit:after{width:390px;height:390px}.tower{width:118px}.opill{font-size:12px;padding:8px 11px}.p-jubail{left:0}.p-haraj{right:0}.bstats b{font-size:34px}}
 footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font-size:13px;line-height:1.8}footer b{color:#fff}
 </style></head><body>
 <header><div><div class="logo">KH <span>DREAM</span></div><div class="tag">DREAM • TRUST • SUCCESS</div></div>
@@ -122,26 +80,6 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 </div></div></section>
 
 
-<div class="branch" id="branches">
-<div class="bswitch"><button id="bb1" class="on" onclick="showBranch(1)">Branch Design 1</button><button id="bb2" onclick="showBranch(2)">Branch Design 2</button></div>
-
-<div class="bpanel on" id="bp1"><div class="b1">
-<div style="position:relative;z-index:2"><span class="bpill"><i>●</i><span id="boff">OFFLINE BRANCH</span></span>
-<h2 id="bh1">Our Branch <span>Offices</span></h2>
-<p class="blead" id="blead">To serve you better, our offline branches are connected nationwide so you can get support from anywhere. Tap any branch to chat on WhatsApp.</p>
-<div class="bstats"><div><b>8</b><small id="bst1">TOTAL BRANCHES</small></div><div><b>24/7</b><small id="bst2">CUSTOMER SERVICE</small></div></div></div>
-<div class="orbit" id="orbit">
-<svg class="tower" viewBox="0 0 160 340" aria-label="Kingdom Centre Riyadh"><defs><linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#7fb2e8"/><stop offset=".45" stop-color="#2456c8"/><stop offset="1" stop-color="#172653"/></linearGradient></defs><path d="M35 335 L48 35 Q50 12 68 8 L80 105 L92 8 Q110 12 112 35 L125 335 Z" fill="url(#tg)"/><path d="M68 8 L80 105 L92 8 L86 8 L80 72 L74 8Z" fill="#eaf3ff" opacity=".85"/><path d="M52 70 L108 70 M50 130 L110 130 M48 200 L112 200 M45 270 L115 270" stroke="#dceaff" stroke-width="2" opacity=".55"/></svg>
-<div class="podium"></div>
-</div></div></div>
-
-<div class="bpanel" id="bp2"><div class="b2">
-<div class="b2head"><span class="bpill"><i>●</i><span id="boff2">OFFLINE BRANCH</span></span>
-<h2 id="bh2">Our Branch <span>Offices</span></h2>
-<p id="blead2">8 branches across Riyadh, Jeddah and Jubail — tap any card to chat with that branch on WhatsApp.</p></div>
-<div class="bgrid" id="bgrid"></div>
-</div></div>
-</div>
 <footer><b>KH DREAM SERVICES LTD</b><br>Riyadh | Jeddah | Jubail<br><span id="foot">Choose Design 1, 2 or 3 — tell us which one you like.</span></footer>
 
 <script>
@@ -164,38 +102,10 @@ fill('r3',T.slice(0,4),card2);fill('r4',T.slice(4),card2);
 function card3(t,i){return `<figure class="card3"><figcaption class="who"><div class="av ${i%2?'r':''}">${ini(t[0])}</div><div><div class="name">${t[0]}</div><div class="meta">${t[1]}</div></div></figcaption><div class="stars">★★★★★</div><p>“${t[2]}”</p><div class="sample">SAMPLE / DEMO</div></figure>`}
 fill('r5',T.slice(0,4),card3);fill('r6',T.slice(4),card3);
 
-const BR=[
-{en:"Olaya Head Office",bn:"ওলাইয়া হেড অফিস",cityEn:"Riyadh",cityBn:"রিয়াদ",addrEn:"Musa Complex, Building 3, First Floor, Shop No. 19, Opposite King Fahad Library",addrBn:"মুসা কমপ্লেক্স, বিল্ডিং ৩, প্রথম তলা, দোকান নং ১৯, কিং ফাহাদ লাইব্রেরির বিপরীতে",num:"057 202 0315",cls:"head",head:1},
-{en:"Rawdah",bn:"রাওদাহ",cityEn:"Riyadh",cityBn:"রিয়াদ",addrEn:"Prince Bandar Ibn Abdulaziz Street, Al Andalus",addrBn:"প্রিন্স বান্দার ইবনে আব্দুলআজিজ স্ট্রিট, আল আন্দালুস",num:"057 044 1536",cls:"p-rawdah"},
-{en:"Manfuhah Branch-1",bn:"মানফুহা শাখা-১",cityEn:"Riyadh · Haraj Bin Qasim",cityBn:"রিয়াদ · হারাজ বিন কাসিম",addrEn:"Dabbab Road, Haraj Bin Qasim",addrBn:"দাব্বাব রোড, হারাজ বিন কাসিম",num:"057 404 7388",cls:"p-haraj"},
-{en:"Manfuhah Branch-2",bn:"মানফুহা শাখা-২",cityEn:"Riyadh · Crystal Market",cityBn:"রিয়াদ · ক্রিস্টাল মার্কেট",addrEn:"Ishara Farzan, Crystal Market",addrBn:"ইশারা ফারজান, ক্রিস্টাল মার্কেট",num:"054 677 4659",cls:"p-crystal"},
-{en:"Aziziyah",bn:"আজিজিয়াহ",cityEn:"Riyadh · Al Aziziyah",cityBn:"রিয়াদ · আল আজিজিয়াহ",addrEn:"Opposite SAPTCO Bus Stand, Al Aziziyah",addrBn:"SAPTCO বাস স্ট্যান্ডের বিপরীতে, আল আজিজিয়াহ",num:"053 768 1618",cls:"p-aziziyah"},
-{en:"Jaradiyah",bn:"জারাদিয়াহ",cityEn:"Riyadh · Al Jaradiyah",cityBn:"রিয়াদ · আল জারাদিয়াহ",addrEn:"Ishara Asir, Al Jaradiyah",addrBn:"ইশারা আসির, আল জারাদিয়াহ",num:"050 854 1856",cls:"p-jaradiyah"},
-{en:"Jeddah Branch",bn:"জেদ্দা শাখা",cityEn:"Jeddah · Al-Wafa",cityBn:"জেদ্দা · আল-ওয়াফা",addrEn:"Al Wafa, Jeddah 23786",addrBn:"আল ওয়াফা, জেদ্দা 23786",num:"057 303 0785",cls:"p-jeddah"},
-{en:"Jubail Branch",bn:"জুবাইল শাখা",cityEn:"Jubail · City Center",cityBn:"জুবাইল · সিটি সেন্টার",addrEn:"Jubail City Center, Second Floor",addrBn:"জুবাইল সিটি সেন্টার, দ্বিতীয় তলা",num:"057 202 0047",cls:"p-jubail"}];
 let curLang='en';
-const wa=n=>'https://wa.me/966'+n.replace(/\D/g,'').slice(1);
-function renderBranch(){
- const bn=curLang==='bn';
- document.getElementById('boff').textContent=bn?'অফলাইন শাখা':'OFFLINE BRANCH';
- document.getElementById('boff2').textContent=bn?'অফলাইন শাখা':'OFFLINE BRANCH';
- document.getElementById('bh1').innerHTML=bn?'আমাদের শাখা <span>অফিস</span>':'Our Branch <span>Offices</span>';
- document.getElementById('bh2').innerHTML=bn?'আমাদের শাখা <span>অফিস</span>':'Our Branch <span>Offices</span>';
- document.getElementById('blead').textContent=bn?'আপনাকে আরও ভালো সেবা দিতে আমাদের অফলাইন শাখাগুলো সারা দেশে যুক্ত আছে, যাতে যেকোনো জায়গা থেকে সাপোর্ট পান। WhatsApp-এ কথা বলতে যেকোনো শাখায় ট্যাপ করুন।':'To serve you better, our offline branches are connected nationwide so you can get support from anywhere. Tap any branch to chat on WhatsApp.';
- document.getElementById('blead2').textContent=bn?'রিয়াদ, জেদ্দা ও জুবাইল জুড়ে ৮টি শাখা — সেই শাখার সাথে WhatsApp-এ কথা বলতে যেকোনো কার্ডে ট্যাপ করুন।':'8 branches across Riyadh, Jeddah and Jubail — tap any card to chat with that branch on WhatsApp.';
- document.getElementById('bst1').textContent=bn?'মোট শাখা':'TOTAL BRANCHES';
- document.getElementById('bst2').textContent=bn?'কাস্টমার সার্ভিস':'CUSTOMER SERVICE';
- const orbit=document.getElementById('orbit');
- orbit.querySelectorAll('.opill').forEach(e=>e.remove());
- BR.forEach(b=>{const a=document.createElement('a');a.className='opill '+b.cls;a.href=wa(b.num);a.target='_blank';a.rel='noopener';
-  a.innerHTML=`<span class="ic">▦</span><span><b>${bn?b.bn:b.en}</b><small>${bn?b.cityBn:b.cityEn} · ${b.num}</small></span>`;orbit.appendChild(a)});
- document.getElementById('bgrid').innerHTML=BR.map(b=>`<a class="bcard" href="${wa(b.num)}" target="_blank" rel="noopener">${b.head?`<span class="headtag">${bn?'হেড অফিস':'HEAD OFFICE'}</span>`:''}<div class="pin">⌖</div><h3>${bn?b.bn:b.en}</h3><p>${bn?b.addrBn:b.addrEn}</p><div class="num"><i>✆</i>${b.num}</div></a>`).join('');
-}
-function showBranch(n){[1,2].forEach(i=>{document.getElementById('bp'+i).classList.toggle('on',i===n);document.getElementById('bb'+i).classList.toggle('on',i===n)})}
-renderBranch();
 function show(n){[1,2,3].forEach(i=>{document.getElementById('s'+i).classList.toggle('on',i===n);document.getElementById('b'+i).classList.toggle('on',i===n)})}
 const L={en:{h:'What our <span>clients say</span>',s:'Investor, Visa, Air Ticketing and Tour clients across Riyadh, Jeddah and Jubail.',n:'Demo / sample testimonials — real client reviews will replace these.',f:'Choose Design 1, 2 or 3 — tell us which one you like.',d3h:'Client reviews',d3p:'Investor, Visa, Air Ticketing and Tour clients across Saudi Arabia.'},
 bn:{h:'আমাদের <span>ক্লায়েন্টরা যা বলেন</span>',s:'রিয়াদ, জেদ্দা ও জুবাইল জুড়ে ইনভেস্টর, ভিসা, এয়ার টিকিটিং ও ট্যুর ক্লায়েন্টদের মতামত।',n:'Demo / sample মতামত — আসল ক্লায়েন্ট রিভিউ এলে এগুলো বদলে দেওয়া হবে।',f:'Design 1, 2 নাকি 3 — কোনটা পছন্দ বলো।',d3h:'ক্লায়েন্ট রিভিউ',d3p:'সৌদি আরব জুড়ে ইনভেস্টর, ভিসা, এয়ার টিকিটিং ও ট্যুর ক্লায়েন্টদের মতামত।'}};
-function setLang(l){curLang=l;renderBranch();document.getElementById('h1').innerHTML=L[l].h;document.getElementById('sub').textContent=L[l].s;document.getElementById('note').textContent=L[l].n;document.getElementById('foot').textContent=L[l].f;document.getElementById('d3h').textContent=L[l].d3h;document.getElementById('d3p').textContent=L[l].d3p;
+function setLang(l){curLang=l;document.getElementById('h1').innerHTML=L[l].h;document.getElementById('sub').textContent=L[l].s;document.getElementById('note').textContent=L[l].n;document.getElementById('foot').textContent=L[l].f;document.getElementById('d3h').textContent=L[l].d3h;document.getElementById('d3p').textContent=L[l].d3p;
 document.getElementById('len').classList.toggle('on',l==='en');document.getElementById('lbn').classList.toggle('on',l==='bn');document.documentElement.lang=l==='bn'?'bn':'en'}
 </script></body></html>
