@@ -22,15 +22,15 @@ section{display:none;padding:26px 0 54px}section.on{display:block}
 /* Design 1 grid */
 .gridwrap{border-top:1px solid #dde3ef;border-bottom:1px solid #dde3ef;background:#fff}
 .gridwrap .row2{border-top:1px solid #dde3ef}
-.card1{width:min(300px,84vw);min-height:118px;flex-shrink:0;padding:12px 14px;border-right:1px solid #dde3ef;display:flex;flex-direction:column}
+.card1{width:min(260px,80vw);height:215px;flex-shrink:0;padding:14px 15px;border-right:1px solid #dde3ef;display:flex;flex-direction:column;overflow:hidden}
 .who{display:flex;gap:12px;align-items:center;margin-bottom:12px}
 .av{width:42px;height:42px;border-radius:50%;background:#172653;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
 .av.r{background:#ed1c2e}.name{font-weight:700;font-size:14px}.meta{font-size:12px;color:#7c8aa8}
-.card1 p{font-size:14.5px;line-height:1.65;color:#43536f}.card1 b{color:#ed1c2e}
+.card1 p{font-size:13.5px;line-height:1.6;color:#43536f;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}.card1 b{color:#ed1c2e}
 .sample{margin-top:auto;padding-top:10px;font-size:10px;letter-spacing:2px;color:#b0bace;font-weight:800}
 /* Design 2 small cards */
-.card2{width:min(275px,84vw);flex-shrink:0;background:#fff;border:1px solid #e3e8f2;border-radius:14px;padding:11px 13px;margin:5px;box-shadow:0 4px 14px rgba(23,38,83,.05)}
-.card2 p{font-size:13.5px;line-height:1.6;color:#43536f;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card2{width:min(260px,80vw);height:215px;flex-shrink:0;background:#fff;border:1px solid #e3e8f2;border-radius:14px;padding:14px 15px;margin:5px;box-shadow:0 4px 14px rgba(23,38,83,.05);display:flex;flex-direction:column;overflow:hidden}
+.card2 p{font-size:13.5px;line-height:1.6;color:#43536f;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .stars{color:#f5a623;letter-spacing:2px;margin:6px 0}
 
 /* Design 3 premium */
@@ -43,8 +43,8 @@ section{display:none;padding:26px 0 54px}section.on{display:block}
 .summary .stars{font-size:24px;margin:8px 0 2px}
 .badge{display:inline-block;margin-top:12px;background:#fff5f6;border:1px solid #f3c2c7;color:#ed1c2e;padding:6px 12px;border-radius:999px;font-size:11px;letter-spacing:2px;font-weight:800;width:max-content;position:relative}
 .d3main{min-width:0;display:flex;flex-direction:column;gap:10px;justify-content:center}
-.card3{width:min(300px,84vw);flex-shrink:0;background:#fff;border:1px solid #e6ebf5;border-radius:16px;padding:12px 14px;margin:4px 6px;box-shadow:0 8px 22px rgba(23,38,83,.07);position:relative}
-.card3 p{font-size:13.5px;line-height:1.55;color:#33415e}
+.card3{width:min(260px,80vw);height:215px;flex-shrink:0;background:#fff;border:1px solid #e6ebf5;border-radius:16px;padding:14px 15px;margin:4px 6px;box-shadow:0 8px 22px rgba(23,38,83,.07);position:relative;display:flex;flex-direction:column;overflow:hidden}
+.card3 p{font-size:13.5px;line-height:1.6;color:#33415e;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .card3 .av{width:34px;height:34px;font-size:13px}
 .card3 .name{font-size:14px}
 @media(max-width:820px){.d3wrap{grid-template-columns:1fr}.summary{padding:28px 24px}}
@@ -96,7 +96,7 @@ function fill(id,items,fn){const h=items.map(fn).join('');document.getElementByI
 fill('r1',T.slice(0,4),card1);fill('r2',T.slice(4),card1);
 fill('r3',T.slice(0,4),card2);fill('r4',T.slice(4),card2);
 
-function card3(t,i){return `<figure class="card3"><div class="stars">★★★★★</div><p>“${t[2]}”</p><figcaption class="who" style="margin:12px 0 0"><div class="av ${i%2?'r':''}">${ini(t[0])}</div><div><div class="name">${t[0]}</div><div class="meta">${t[1]}</div></div></figcaption><div class="sample">SAMPLE / DEMO</div></figure>`}
+function card3(t,i){return `<figure class="card3"><figcaption class="who"><div class="av ${i%2?'r':''}">${ini(t[0])}</div><div><div class="name">${t[0]}</div><div class="meta">${t[1]}</div></div></figcaption><div class="stars">★★★★★</div><p>“${t[2]}”</p><div class="sample">SAMPLE / DEMO</div></figure>`}
 fill('r5',T.slice(0,4),card3);fill('r6',T.slice(4),card3);
 function show(n){[1,2,3].forEach(i=>{document.getElementById('s'+i).classList.toggle('on',i===n);document.getElementById('b'+i).classList.toggle('on',i===n)})}
 const L={en:{h:'What our <span>clients say</span>',s:'Investor, Visa, Air Ticketing and Tour clients across Riyadh, Jeddah and Jubail.',n:'Demo / sample testimonials — real client reviews will replace these.',f:'Choose Design 1, 2 or 3 — tell us which one you like.'},
