@@ -51,53 +51,48 @@ section{display:none;padding:26px 0 54px}section.on{display:block}
 @media(max-width:560px){.card1,.card2,.card3{height:198px}}
 
 
-/* Umrah Pricing — screenshot layout, subtle Hajj/Umrah vibe */
-.pricing{padding:64px 18px 70px;background:#f6f7f9}
-.pwrap{max-width:1240px;margin:auto}
-.phead{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:26px}
-.pkick{color:#ed1c2e;font-weight:800;letter-spacing:1px;font-size:13px}
-.phead h2{font-size:clamp(30px,4.5vw,48px);line-height:1.25;color:#111}.phead h2 span{color:#ed1c2e}
-.phead p{color:#5b6b8c;line-height:1.7;margin-top:6px}
-.pswitch{display:flex;gap:10px;justify-content:center;margin:8px 0 24px;flex-wrap:wrap}
+/* Umrah Pricing — main site system, subtle Kaaba vibe */
+.pricing{padding:72px 24px 80px;background:#f6f7f9}
+.pwrap{max-width:1280px;margin:auto}
+.phead{display:flex;justify-content:space-between;gap:28px;align-items:center;flex-wrap:wrap;margin-bottom:34px}
+.pkick{color:#ed1c2e;font-weight:700;letter-spacing:.4px;font-size:13px;margin-bottom:8px}
+.phead h2{font-size:clamp(34px,4.2vw,52px);line-height:1.18;color:#0b0b0f;font-weight:800;letter-spacing:-.5px}.phead h2 span{color:#ed1c2e}
+.phead p{color:#5b6b8c;line-height:1.7;margin-top:10px;font-size:16px}
+.pswitch{display:flex;gap:10px;justify-content:center;margin:0 0 30px;flex-wrap:wrap}
 .pswitch button{border:1px solid #d5dbe8;background:#fff;color:#172653;padding:11px 22px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit}
 .pswitch button.on{background:#172653;color:#fff;border-color:#172653}
 .pdesign{display:none}.pdesign.on{display:block}
-.tabs{display:flex;gap:6px;background:#fff;border:1px solid #e3e8f2;border-radius:999px;padding:5px;flex-wrap:wrap;box-shadow:0 6px 18px rgba(23,38,83,.06)}
-.tabs button{border:0;background:transparent;padding:10px 18px;border-radius:999px;font-weight:700;color:#43536f;cursor:pointer;font-family:inherit}
-.tabs button.on{background:#172653;color:#fff}
-.toggle{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e3e8f2;border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px}
-.toggle input{appearance:none;width:44px;height:24px;border-radius:999px;background:#d5dbe8;position:relative;cursor:pointer;outline:none;flex-shrink:0}
-.toggle input:checked{background:#172653}.toggle input:before{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#fff;top:3px;left:3px;transition:.25s}
+.pcontrols{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.tabs{display:flex;gap:4px;background:#fff;border:1px solid #e7ebf2;border-radius:999px;padding:6px;box-shadow:0 8px 24px rgba(23,38,83,.07)}
+.tabs button{border:0;background:transparent;padding:11px 22px;border-radius:999px;font-weight:700;color:#43536f;cursor:pointer;font-family:inherit;font-size:15px;white-space:nowrap}
+.tabs button.on{background:#0a2a63;color:#fff}
+.toggle{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e7ebf2;border-radius:999px;padding:9px 16px 9px 10px;font-weight:700;font-size:14px;color:#172653;box-shadow:0 8px 24px rgba(23,38,83,.05)}
+.toggle input{appearance:none;width:46px;height:26px;border-radius:999px;background:#d7dee9;position:relative;cursor:pointer;outline:none;flex-shrink:0;transition:.25s}
+.toggle input:checked{background:#0a2a63}.toggle input:before{content:"";position:absolute;width:20px;height:20px;border-radius:50%;background:#fff;top:3px;left:3px;transition:.25s;box-shadow:0 2px 6px rgba(0,0,0,.18)}
 .toggle input:checked:before{left:23px}
-.off{background:#fff3cd;color:#8a6508;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800}
-.pgrid{display:grid;grid-template-columns:400px 1fr;gap:22px;align-items:stretch}
-.featured{border-radius:26px;overflow:hidden;position:relative;color:#fff;min-height:560px;display:flex;flex-direction:column;justify-content:center;padding:38px 34px;background:linear-gradient(165deg,#123a7d,#0a2a63 70%);box-shadow:0 24px 50px rgba(23,38,83,.22)}
-.featured:before{content:"";position:absolute;inset:auto 0 0 0;height:46%;background:url('https://sarainternationaltravel.com/wp-content/uploads/2024/10/Makkah-1024x576.jpeg') center 72%/cover;opacity:.34;-webkit-mask-image:linear-gradient(180deg,transparent,#000 55%);mask-image:linear-gradient(180deg,transparent,#000 55%)}
+.off{background:#fff3cd;color:#8a6508;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800}
+.pgrid{display:grid;grid-template-columns:400px 1fr;gap:24px;align-items:stretch}
+.featured{border-radius:26px;overflow:hidden;position:relative;color:#fff;min-height:572px;display:flex;flex-direction:column;justify-content:center;padding:40px 36px;background:linear-gradient(160deg,#0d3f8c,#082a63 72%);box-shadow:0 24px 50px rgba(10,42,99,.24)}
+.featured:before{content:"";position:absolute;inset:auto 0 0 0;height:42%;background:url('https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?q=80&w=900&auto=format&fit=crop') center 78%/cover;opacity:.20;-webkit-mask-image:linear-gradient(180deg,transparent,#000 60%);mask-image:linear-gradient(180deg,transparent,#000 60%)}
 .featured>*{position:relative;z-index:1}
-.featured .moon{position:absolute;top:24px;right:30px;font-size:30px;color:#f5c542;z-index:2}
-.offer{display:inline-block;background:#ed1c2e;color:#fff;border-radius:999px;padding:5px 14px;font-size:12px;font-weight:800;width:max-content}
-.featured h3{font-size:30px;line-height:1.35;margin:16px 0 6px}.featured .fsub{opacity:.85;line-height:1.6}
-.price{font-size:52px;font-weight:800;margin:20px 0}.price small{font-size:15px;color:#f5c542}.price span{font-size:14px;font-weight:600;opacity:.85}
-.feat{list-style:none;padding:0;line-height:2.15;font-size:15px}.feat li:before{content:"✓ ";color:#f5c542;font-weight:800}
-.book{display:block;text-align:center;background:#ed1c2e;color:#fff;text-decoration:none;font-weight:800;padding:16px;border-radius:999px;margin-top:24px}
-.rows{display:flex;flex-direction:column;gap:18px;justify-content:space-between}
-.prow{background:#fff;border:1px solid #e8ecf3;border-radius:22px;padding:26px 30px;display:flex;gap:20px;align-items:center;box-shadow:0 10px 28px rgba(23,38,83,.05);flex:1}
-.thumb{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #e9d9a6;flex-shrink:0;background:#eef3fc}
-.prow h3{font-size:21px;margin-bottom:8px;color:#172653}.prow ul{list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap;color:#5b6b8c;font-size:13.5px;line-height:1.7}
+.featured .moon{position:absolute;top:26px;right:30px;font-size:22px;color:#f5c542;opacity:.9;z-index:2}
+.offer{display:inline-block;background:#ed1c2e;color:#fff;border-radius:999px;padding:6px 15px;font-size:12.5px;font-weight:800;width:max-content}
+.featured h3{font-size:31px;line-height:1.32;margin:18px 0 8px;font-weight:800}.featured .fsub{opacity:.86;line-height:1.6;font-size:15px}
+.price{font-size:54px;font-weight:800;margin:24px 0 18px;letter-spacing:-1px}.price small{font-size:15px;color:#f5c542;letter-spacing:0}.price>span:last-child{font-size:14px;font-weight:600;opacity:.85;letter-spacing:0}
+.feat{list-style:none;padding:0;line-height:2.2;font-size:15px}.feat li:before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;border:1.5px solid rgba(245,197,66,.75);border-radius:50%;color:#f5c542;font-size:11px;font-weight:800;margin-right:10px;vertical-align:-3px}
+.book{display:block;text-align:center;background:#ed1c2e;color:#fff;text-decoration:none;font-weight:800;padding:17px;border-radius:999px;margin-top:28px;font-size:16px;transition:.25s}.book:hover{background:#c8102e}
+.rows{display:flex;flex-direction:column;gap:20px;justify-content:space-between}
+.prow{background:#fff;border:1px solid #e8ecf3;border-radius:24px;padding:28px 32px;display:flex;gap:22px;align-items:center;box-shadow:0 10px 28px rgba(23,38,83,.045);flex:1;transition:.25s}.prow:hover{box-shadow:0 16px 36px rgba(23,38,83,.09);transform:translateY(-2px)}
+.thumb{width:66px;height:66px;border-radius:50%;flex-shrink:0;background:#eef3fc;display:flex;align-items:center;justify-content:center;color:#172653}
+.thumb svg{width:28px;height:28px}
+.prow h3{font-size:22px;margin-bottom:9px;color:#101828;font-weight:800}.prow ul{list-style:none;padding:0;display:flex;gap:8px 18px;flex-wrap:wrap;color:#5b6b8c;font-size:13.5px;line-height:1.65}
 .prow li:before{content:"✓ ";color:#c9a227;font-weight:800}
-.pbuy{margin-left:auto;text-align:right;flex-shrink:0}.pbuy .amt{font-size:30px;font-weight:800;color:#172653}.pbuy .amt small{font-size:13px;color:#ed1c2e}
-.pbuy a{display:inline-block;margin-top:10px;background:#172653;color:#fff;text-decoration:none;font-weight:700;padding:11px 22px;border-radius:999px}
-/* Design 2 — same layout, stronger vibe */
-.pvibe{background:linear-gradient(180deg,#fffaf0,#fff);border:1px solid #eee3c2;border-radius:34px;padding:34px 30px}
-.pvibe .pkick{color:#b8860b}
-.pvibe .featured{background:linear-gradient(180deg,rgba(10,32,74,.82),rgba(10,32,74,.96) 68%),url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg/1280px-Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg') center/cover;border:2px solid #d4af37}
-.pvibe .featured:before{display:none}
-.pvibe .thumb{border-radius:32px 32px 14px 14px;width:70px;height:76px;border-color:#d4af37}
-.pvibe .prow{border-color:#eee3c2}
-.pvibe .tabs button.on{background:#b8860b}
-.pattern{text-align:center;color:#d4af37;letter-spacing:10px;margin-bottom:14px;font-size:16px}
-@media(max-width:900px){.pgrid{grid-template-columns:1fr}.featured{min-height:500px}.prow{flex-wrap:wrap;padding:22px}.pbuy{margin-left:0;text-align:left}.pvibe{padding:24px 16px}}
-
+.pbuy{margin-left:auto;text-align:right;flex-shrink:0}.pbuy .amt{font-size:32px;font-weight:800;color:#101828;letter-spacing:-.5px}.pbuy .amt small{font-size:13px;color:#ed1c2e;letter-spacing:0}
+.pbuy a{display:inline-block;margin-top:12px;background:#0a2a63;color:#fff;text-decoration:none;font-weight:700;padding:12px 24px;border-radius:999px;transition:.25s}.pbuy a:hover{background:#ed1c2e}
+/* Design 2 — identical system, Kaaba slightly clearer */
+.pvibe .featured:before{opacity:.32}
+.pvibe .thumb{background:#fdf6e3;color:#8a6508}
+@media(max-width:900px){.pricing{padding:52px 16px 60px}.pgrid{grid-template-columns:1fr}.featured{min-height:520px;padding:34px 26px}.prow{flex-wrap:wrap;padding:24px}.pbuy{margin-left:0;text-align:left}.phead{align-items:flex-start}.tabs{overflow-x:auto;max-width:100%}}
 footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font-size:13px;line-height:1.8}footer b{color:#fff}
 </style></head><body>
 <header><div><div class="logo">KH <span>DREAM</span></div><div class="tag">DREAM • TRUST • SUCCESS</div></div>
@@ -135,10 +130,10 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 <div class="pdesign on" id="pd1">
 <div class="">
 
-<div class="phead"><div><div class="pkick" data-en="— PRICING ☾" data-bn="— প্রাইসিং ☾">— PRICING ☾</div>
+<div class="phead"><div><div class="pkick" data-en="— PRICING" data-bn="— প্রাইসিং">— PRICING</div>
 <h2 data-en="Transparent <span>Pricing Plans</span>" data-bn="স্বচ্ছ <span>প্রাইসিং প্ল্যান</span>">Transparent <span>Pricing Plans</span></h2>
 <p data-en="No hidden fees. Choose the plan you need." data-bn="কোনো লুকানো ফি নেই। আপনার প্রয়োজনমতো প্ল্যান বেছে নিন।">No hidden fees. Choose the plan you need.</p></div>
-<div style="display:flex;gap:12px;flex-wrap:wrap"><div class="tabs" data-tabs="1">
+<div class="pcontrols"><div class="tabs" data-tabs="1">
 <button class="on" onclick="ptab(1,'umrah',this)" data-en="Umrah Package" data-bn="ওমরাহ প্যাকেজ">Umrah Package</button>
 <button onclick="ptab(1,'visa',this)" data-en="Visa Service" data-bn="ভিসা সার্ভিস">Visa Service</button>
 <button onclick="ptab(1,'air',this)" data-en="Air Ticketing" data-bn="এয়ার টিকেটিং">Air Ticketing</button></div>
@@ -154,16 +149,15 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 <li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li>
 <li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul>
 <a class="book" target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%20Umrah%20Visa%20%26%20Air%20Ticket%20BDT%20110%2C000" data-en="Book Package →" data-bn="প্যাকেজ বুক করুন →">Book Package →</a></div>
-<div class="rows" id="prows1"><div class="prow" data-cat="umrah visa"><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg/1280px-Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg" alt="Makkah Madinah"><div><h3 data-en="Umrah Visa" data-bn="ওমরাহ ভিসা">Umrah Visa</h3><ul><li data-en="Umrah visa processing" data-bn="ওমরাহ ভিসার প্রক্রিয়াকরণ">Umrah visa processing</li><li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li><li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="25000">25,000</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Umrah%20Visa" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div><div class="prow" data-cat="visa"><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Green_Dome_of_Madinah.jpg/960px-Green_Dome_of_Madinah.jpg" alt="Makkah Madinah"><div><h3 data-en="Family Visit Visa" data-bn="ফ্যামিলি ভিজিট ভিসা">Family Visit Visa</h3><ul><li data-en="Visa processing" data-bn="ভিসা প্রক্রিয়াকরণ">Visa processing</li><li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li><li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="41500">41,500</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Family%20Visit%20Visa" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div><div class="prow" data-cat="umrah air"><img class="thumb" src="https://sarainternationaltravel.com/wp-content/uploads/2024/10/Makkah-1024x576.jpeg" alt="Makkah Madinah"><div><h3 data-en="Basic Umrah Package" data-bn="বেসিক ওমরাহ প্যাকেজ">Basic Umrah Package</h3><ul><li data-en="Umrah visa & health insurance" data-bn="ওমরাহ ভিসা ও হেলথ ইন্স্যুরেন্স">Umrah visa & health insurance</li><li data-en="Direct air ticket (economy)" data-bn="ডিরেক্ট এয়ার টিকিট (ইকোনমি)">Direct air ticket (economy)</li><li data-en="3★ standard hotel in Makkah & Madinah" data-bn="মক্কা ও মদিনায় ৩★ স্ট্যান্ডার্ড হোটেল">3★ standard hotel in Makkah & Madinah</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="45000">45,000</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Basic%20Umrah%20Package" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div></div>
+<div class="rows" id="prows1"><div class="prow" data-cat="umrah visa"><span class="thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></svg></span><div><h3 data-en="Umrah Visa" data-bn="ওমরাহ ভিসা">Umrah Visa</h3><ul><li data-en="Umrah visa processing" data-bn="ওমরাহ ভিসার প্রক্রিয়াকরণ">Umrah visa processing</li><li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li><li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="25000">25,000</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Umrah%20Visa" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div><div class="prow" data-cat="visa"><span class="thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><h3 data-en="Family Visit Visa" data-bn="ফ্যামিলি ভিজিট ভিসা">Family Visit Visa</h3><ul><li data-en="Visa processing" data-bn="ভিসা প্রক্রিয়াকরণ">Visa processing</li><li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li><li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="41500">41,500</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Family%20Visit%20Visa" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div><div class="prow" data-cat="umrah air"><span class="thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><h3 data-en="Basic Umrah Package" data-bn="বেসিক ওমরাহ প্যাকেজ">Basic Umrah Package</h3><ul><li data-en="Umrah visa & health insurance" data-bn="ওমরাহ ভিসা ও হেলথ ইন্স্যুরেন্স">Umrah visa & health insurance</li><li data-en="Direct air ticket (economy)" data-bn="ডিরেক্ট এয়ার টিকিট (ইকোনমি)">Direct air ticket (economy)</li><li data-en="3★ standard hotel in Makkah & Madinah" data-bn="মক্কা ও মদিনায় ৩★ স্ট্যান্ডার্ড হোটেল">3★ standard hotel in Makkah & Madinah</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="45000">45,000</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Basic%20Umrah%20Package" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div></div>
 </div></div></div>
 
 <div class="pdesign " id="pd2">
 <div class="pvibe">
-<div class="pattern">☾ ✦ ☾ ✦ ☾</div>
-<div class="phead"><div><div class="pkick" data-en="— PRICING ☾" data-bn="— প্রাইসিং ☾">— PRICING ☾</div>
+<div class="phead"><div><div class="pkick" data-en="— PRICING" data-bn="— প্রাইসিং">— PRICING</div>
 <h2 data-en="Transparent <span>Pricing Plans</span>" data-bn="স্বচ্ছ <span>প্রাইসিং প্ল্যান</span>">Transparent <span>Pricing Plans</span></h2>
 <p data-en="No hidden fees. Choose the plan you need." data-bn="কোনো লুকানো ফি নেই। আপনার প্রয়োজনমতো প্ল্যান বেছে নিন।">No hidden fees. Choose the plan you need.</p></div>
-<div style="display:flex;gap:12px;flex-wrap:wrap"><div class="tabs" data-tabs="2">
+<div class="pcontrols"><div class="tabs" data-tabs="2">
 <button class="on" onclick="ptab(2,'umrah',this)" data-en="Umrah Package" data-bn="ওমরাহ প্যাকেজ">Umrah Package</button>
 <button onclick="ptab(2,'visa',this)" data-en="Visa Service" data-bn="ভিসা সার্ভিস">Visa Service</button>
 <button onclick="ptab(2,'air',this)" data-en="Air Ticketing" data-bn="এয়ার টিকেটিং">Air Ticketing</button></div>
@@ -179,7 +173,7 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 <li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li>
 <li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul>
 <a class="book" target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%20Umrah%20Visa%20%26%20Air%20Ticket%20BDT%20110%2C000" data-en="Book Package →" data-bn="প্যাকেজ বুক করুন →">Book Package →</a></div>
-<div class="rows" id="prows2"><div class="prow" data-cat="umrah visa"><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg/1280px-Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg" alt="Makkah Madinah"><div><h3 data-en="Umrah Visa" data-bn="ওমরাহ ভিসা">Umrah Visa</h3><ul><li data-en="Umrah visa processing" data-bn="ওমরাহ ভিসার প্রক্রিয়াকরণ">Umrah visa processing</li><li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li><li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="25000">25,000</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Umrah%20Visa" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div><div class="prow" data-cat="visa"><img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Green_Dome_of_Madinah.jpg/960px-Green_Dome_of_Madinah.jpg" alt="Makkah Madinah"><div><h3 data-en="Family Visit Visa" data-bn="ফ্যামিলি ভিজিট ভিসা">Family Visit Visa</h3><ul><li data-en="Visa processing" data-bn="ভিসা প্রক্রিয়াকরণ">Visa processing</li><li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li><li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="41500">41,500</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Family%20Visit%20Visa" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div><div class="prow" data-cat="umrah air"><img class="thumb" src="https://sarainternationaltravel.com/wp-content/uploads/2024/10/Makkah-1024x576.jpeg" alt="Makkah Madinah"><div><h3 data-en="Basic Umrah Package" data-bn="বেসিক ওমরাহ প্যাকেজ">Basic Umrah Package</h3><ul><li data-en="Umrah visa & health insurance" data-bn="ওমরাহ ভিসা ও হেলথ ইন্স্যুরেন্স">Umrah visa & health insurance</li><li data-en="Direct air ticket (economy)" data-bn="ডিরেক্ট এয়ার টিকিট (ইকোনমি)">Direct air ticket (economy)</li><li data-en="3★ standard hotel in Makkah & Madinah" data-bn="মক্কা ও মদিনায় ৩★ স্ট্যান্ডার্ড হোটেল">3★ standard hotel in Makkah & Madinah</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="45000">45,000</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Basic%20Umrah%20Package" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div></div>
+<div class="rows" id="prows2"><div class="prow" data-cat="umrah visa"><span class="thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></svg></span><div><h3 data-en="Umrah Visa" data-bn="ওমরাহ ভিসা">Umrah Visa</h3><ul><li data-en="Umrah visa processing" data-bn="ওমরাহ ভিসার প্রক্রিয়াকরণ">Umrah visa processing</li><li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li><li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="25000">25,000</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Umrah%20Visa" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div><div class="prow" data-cat="visa"><span class="thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><h3 data-en="Family Visit Visa" data-bn="ফ্যামিলি ভিজিট ভিসা">Family Visit Visa</h3><ul><li data-en="Visa processing" data-bn="ভিসা প্রক্রিয়াকরণ">Visa processing</li><li data-en="Visa application support" data-bn="ভিসা আবেদনের সহায়তা">Visa application support</li><li data-en="Document guidance" data-bn="ডকুমেন্ট সংক্রান্ত নির্দেশিকা">Document guidance</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="41500">41,500</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Family%20Visit%20Visa" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div><div class="prow" data-cat="umrah air"><span class="thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><h3 data-en="Basic Umrah Package" data-bn="বেসিক ওমরাহ প্যাকেজ">Basic Umrah Package</h3><ul><li data-en="Umrah visa & health insurance" data-bn="ওমরাহ ভিসা ও হেলথ ইন্স্যুরেন্স">Umrah visa & health insurance</li><li data-en="Direct air ticket (economy)" data-bn="ডিরেক্ট এয়ার টিকিট (ইকোনমি)">Direct air ticket (economy)</li><li data-en="3★ standard hotel in Makkah & Madinah" data-bn="মক্কা ও মদিনায় ৩★ স্ট্যান্ডার্ড হোটেল">3★ standard hotel in Makkah & Madinah</li></ul></div><div class="pbuy"><div class="amt"><small>BDT</small> <span data-price="45000">45,000</span></div><a target="_blank" href="https://wa.me/966572020028?text=Assalamu%20alaikum%2C%20I%20want%20to%20book%3A%20Basic%20Umrah%20Package" data-en="Book Now →" data-bn="বুক করুন →">Book Now →</a></div></div></div>
 </div></div></div>
 </div></div>
 
