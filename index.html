@@ -93,6 +93,61 @@ section{display:none;padding:26px 0 54px}section.on{display:block}
 .pvibe .featured:before{opacity:.32}
 .pvibe .thumb{background:#fdf6e3;color:#8a6508}
 @media(max-width:900px){.pricing{padding:52px 16px 60px}.pgrid{grid-template-columns:1fr}.featured{min-height:520px;padding:34px 26px}.prow{flex-wrap:wrap;padding:24px}.pbuy{margin-left:0;text-align:left}.phead{align-items:flex-start}.tabs{overflow-x:auto;max-width:100%}}
+
+/* Booking — website booking (demo), not WhatsApp */
+.booking{padding:72px 24px 84px;background:linear-gradient(180deg,#eef3fc,#f7f9fc)}
+.bwrap{max-width:1280px;margin:auto}
+.bswitch{display:flex;gap:10px;justify-content:center;margin:0 0 30px;flex-wrap:wrap}
+.bswitch button{border:1px solid #d5dbe8;background:#fff;color:#172653;padding:11px 22px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit}
+.bswitch button.on{background:#ed1c2e;color:#fff;border-color:#ed1c2e}
+.bdesign{display:none}.bdesign.on{display:block}
+.bhead{text-align:center;max-width:720px;margin:0 auto 34px}
+.bhead .pkick{text-align:center}
+.bhead h2{font-size:clamp(32px,4.2vw,50px);line-height:1.2;color:#0b0b0f;font-weight:800}.bhead h2 span{color:#ed1c2e}
+.bhead p{color:#5b6b8c;line-height:1.7;margin-top:10px}
+.bdemo{display:inline-block;margin-top:14px;background:#fff5f6;border:1px solid #f3c2c7;color:#ed1c2e;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:1px}
+/* Design 1 split */
+.bsplit{display:grid;grid-template-columns:400px 1fr;border-radius:28px;overflow:hidden;box-shadow:0 26px 60px rgba(23,38,83,.16);background:#fff}
+.bpanel{background:linear-gradient(165deg,#0d3f8c,#081f4d 75%);color:#fff;padding:44px 36px;position:relative;overflow:hidden}
+.bpanel:before{content:"";position:absolute;inset:auto -60px -90px auto;width:280px;height:280px;border-radius:50%;background:rgba(237,28,46,.28)}
+.bpanel>*{position:relative;z-index:1}
+.bpanel .logo{font-size:22px}.bpanel h3{font-size:30px;line-height:1.3;margin:20px 0 10px}
+.bpanel p{opacity:.87;line-height:1.7;font-size:15px}
+.bpoints{list-style:none;padding:0;margin-top:26px;line-height:1.5}
+.bpoints li{display:flex;gap:12px;margin-bottom:18px;font-size:15px}
+.bpoints .ic{width:38px;height:38px;flex-shrink:0;border-radius:12px;background:rgba(255,255,255,.13);display:flex;align-items:center;justify-content:center;font-size:18px}
+.bpoints b{display:block}.bpoints span{opacity:.8;font-size:13px}
+.bform{padding:40px 40px 34px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:14px;color:#172653}
+.field label i{color:#ed1c2e;font-style:normal}
+.field input,.field select,.field textarea{font-family:inherit;font-size:15px;padding:13px 15px;border:1.5px solid #dbe2ef;border-radius:14px;background:#fbfcfe;color:#172653;outline:none;transition:.2s;width:100%}
+.field textarea{resize:vertical;min-height:86px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#172653;background:#fff;box-shadow:0 0 0 4px rgba(23,38,83,.08)}
+.field input.err,.field select.err{border-color:#ed1c2e;box-shadow:0 0 0 4px rgba(237,28,46,.10)}
+.ferr{display:none;color:#ed1c2e;font-size:12.5px;font-weight:600}
+.ferr.on{display:block}
+.bsubmit{grid-column:1/-1;background:#ed1c2e;color:#fff;border:0;padding:16px;border-radius:999px;font-family:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:.25s;margin-top:4px}
+.bsubmit:hover{background:#c8102e;transform:translateY(-1px)}
+.bnote{grid-column:1/-1;text-align:center;color:#8a97b3;font-size:12.5px;line-height:1.6}
+.bsuccess{display:none;text-align:center;padding:36px 22px}
+.bsuccess.on{display:block}
+.bsuccess .tick{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:#e9f9ee;color:#18a957;display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800}
+.bsuccess h3{font-size:26px;margin-bottom:8px}
+.bsuccess p{color:#5b6b8c;line-height:1.7}
+.bid{display:inline-block;margin:18px 0;background:#172653;color:#fff;font-size:22px;font-weight:800;letter-spacing:2px;padding:13px 30px;border-radius:16px}
+.bagain{background:#fff;border:1.5px solid #d5dbe8;color:#172653;padding:12px 26px;border-radius:999px;font-family:inherit;font-weight:800;cursor:pointer}
+/* Design 2 light steps */
+.bsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:980px;margin:0 auto 26px}
+.bstep{background:#fff;border:1px solid #e3e8f2;border-radius:20px;padding:22px;text-align:center;box-shadow:0 8px 22px rgba(23,38,83,.05)}
+.bstep .num{width:44px;height:44px;margin:0 auto 12px;border-radius:50%;background:#172653;color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+.bstep:nth-child(2) .num{background:#ed1c2e}
+.bstep h3{font-size:17px;margin-bottom:6px}.bstep p{color:#7c8aa8;font-size:13.5px;line-height:1.6}
+.bcard{max-width:980px;margin:auto;background:#fff;border:1px solid #e3e8f2;border-top:6px solid #ed1c2e;border-radius:26px;padding:38px 40px 32px;box-shadow:0 22px 50px rgba(23,38,83,.10)}
+@media(max-width:900px){.booking{padding:52px 16px 60px}.bsplit{grid-template-columns:1fr}.bpanel{padding:34px 26px}.bform,.bcard{padding:28px 20px 24px}.fgrid{grid-template-columns:1fr}.bsteps{grid-template-columns:1fr}}
+
 footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font-size:13px;line-height:1.8}footer b{color:#fff}
 </style></head><body>
 <header><div><div class="logo">KH <span>DREAM</span></div><div class="tag">DREAM • TRUST • SUCCESS</div></div>
@@ -177,6 +232,123 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 </div></div></div>
 </div></div>
 
+<div class="booking" id="booking"><div class="bwrap">
+<div class="bswitch"><button id="bb1" class="on" onclick="bshow(1)">Booking Design 1</button><button id="bb2" onclick="bshow(2)">Booking Design 2</button></div>
+
+<div class="bdesign on" id="bd1">
+<div class="bhead"><div class="pkick" data-en="— BOOKING" data-bn="— বুকিং">— BOOKING</div>
+<h2 data-en="Book your <span>service online</span>" data-bn="অনলাইনে <span>বুকিং করুন</span>">Book your <span>service online</span></h2>
+<p data-en="Fill the form and get your Booking ID instantly — right here on the website." data-bn="ফর্মটি পূরণ করুন আর সাথে সাথে Booking ID পান — ওয়েবসাইটেই।">Fill the form and get your Booking ID instantly — right here on the website.</p>
+<span class="bdemo">SAMPLE / DEMO</span></div>
+<div class="bsplit">
+<aside class="bpanel"><div class="logo">KH <span style="color:#ed1c2e">DREAM</span></div>
+<h3 data-en="Your journey starts with one booking" data-bn="একটি বুকিং দিয়েই শুরু হোক আপনার যাত্রা">Your journey starts with one booking</h3>
+<p data-en="Investor, Umrah, Visa, Air Ticketing, Tour and Digital services — book in minutes." data-bn="ইনভেস্টর, ওমরাহ, ভিসা, এয়ার টিকেটিং, ট্যুর ও ডিজিটাল সার্ভিস — মিনিটেই বুক করুন।">Investor, Umrah, Visa, Air Ticketing, Tour and Digital services — book in minutes.</p>
+<ul class="bpoints">
+<li><span class="ic">⚡</span><div><b data-en="Instant Booking ID" data-bn="সাথে সাথে Booking ID">Instant Booking ID</b><span data-en="No waiting, no phone call needed" data-bn="অপেক্ষা নেই, ফোন করার দরকার নেই">No waiting, no phone call needed</span></div></li>
+<li><span class="ic">🛡️</span><div><b data-en="Trusted service" data-bn="বিশ্বস্ত সার্ভিস">Trusted service</b><span data-en="Riyadh | Jeddah | Jubail branches" data-bn="রিয়াদ | জেদ্দা | জুবাইল শাখা">Riyadh | Jeddah | Jubail branches</span></div></li>
+<li><span class="ic">🕐</span><div><b data-en="24/7 support" data-bn="২৪/৭ সাপোর্ট">24/7 support</b><span data-en="Our team will contact you after booking" data-bn="বুকিংয়ের পর আমাদের টিম যোগাযোগ করবে">Our team will contact you after booking</span></div></li>
+</ul></aside>
+<div class="bform">
+<form class="fgrid" id="bk1form" novalidate onsubmit="return submitBooking(event,'bk1')">
+<div class="field"><label data-en="Full name <i>*</i>" data-bn="পুরো নাম <i>*</i>">Full name <i>*</i></label>
+<input id="bk1name" type="text" autocomplete="name" data-en-ph="e.g. Md. Rahim" data-bn-ph="যেমন: মোঃ রহিম" placeholder="e.g. Md. Rahim">
+<span class="ferr" id="bk1name-e" data-en="Please enter your name." data-bn="অনুগ্রহ করে আপনার নাম লিখুন।">Please enter your name.</span></div>
+<div class="field"><label data-en="Mobile number <i>*</i>" data-bn="মোবাইল নম্বর <i>*</i>">Mobile number <i>*</i></label>
+<input id="bk1mobile" type="tel" autocomplete="tel" inputmode="tel" data-en-ph="e.g. 057 000 0000" data-bn-ph="যেমন: 057 000 0000" placeholder="e.g. 057 000 0000">
+<span class="ferr" id="bk1mobile-e" data-en="Please enter a valid mobile number (at least 9 digits)." data-bn="সঠিক মোবাইল নম্বর লিখুন (কমপক্ষে ৯ ডিজিট)।">Please enter a valid mobile number (at least 9 digits).</span></div>
+<div class="field"><label data-en="Email" data-bn="ইমেইল">Email</label>
+<input id="bk1email" type="email" autocomplete="email" data-en-ph="e.g. you@email.com" data-bn-ph="যেমন: you@email.com" placeholder="e.g. you@email.com">
+<span class="ferr" id="bk1email-e" data-en="Please enter a valid email address." data-bn="সঠিক ইমেইল ঠিকানা লিখুন।">Please enter a valid email address.</span></div>
+<div class="field"><label data-en="Select service <i>*</i>" data-bn="সার্ভিস বেছে নিন <i>*</i>">Select service <i>*</i></label>
+<select id="bk1service">
+<option value="" data-en="— Choose a service —" data-bn="— সার্ভিস বেছে নিন —">— Choose a service —</option>
+<option value="Investor License & Business Setup" data-en="Investor License & Business Setup" data-bn="ইনভেস্টর লাইসেন্স ও বিজনেস সেটআপ">Investor License & Business Setup</option>
+<option value="Umrah Package" data-en="Umrah Package" data-bn="ওমরাহ প্যাকেজ">Umrah Package</option>
+<option value="Visa Processing" data-en="Visa Processing" data-bn="ভিসা প্রসেসিং">Visa Processing</option>
+<option value="Air Ticketing" data-en="Air Ticketing" data-bn="এয়ার টিকেটিং">Air Ticketing</option>
+<option value="Tour Package" data-en="Tour Package" data-bn="ট্যুর প্যাকেজ">Tour Package</option>
+<option value="Digital Services" data-en="Digital Services" data-bn="ডিজিটাল সার্ভিস">Digital Services</option>
+<option value="Other" data-en="Other" data-bn="অন্যান্য">Other</option>
+</select>
+<span class="ferr" id="bk1service-e" data-en="Please select a service." data-bn="অনুগ্রহ করে একটি সার্ভিস বেছে নিন।">Please select a service.</span></div>
+<div class="field"><label data-en="Preferred date <i>*</i>" data-bn="পছন্দের তারিখ <i>*</i>">Preferred date <i>*</i></label>
+<input id="bk1date" type="date">
+<span class="ferr" id="bk1date-e" data-en="Please choose a date (today or later)." data-bn="তারিখ বেছে নিন (আজ বা পরের)।">Please choose a date (today or later).</span></div>
+<div class="field"><label data-en="Number of persons <i>*</i>" data-bn="কতজন ব্যক্তি <i>*</i>">Number of persons <i>*</i></label>
+<input id="bk1persons" type="number" min="1" max="100" value="1">
+<span class="ferr" id="bk1persons-e" data-en="Please enter 1 to 100 persons." data-bn="১ থেকে ১০০ জনের মধ্যে লিখুন।">Please enter 1 to 100 persons.</span></div>
+<div class="field full"><label data-en="Your message" data-bn="আপনার বার্তা">Your message</label>
+<textarea id="bk1message" data-en-ph="Write anything we should know…" data-bn-ph="যা জানানো দরকার লিখুন…" placeholder="Write anything we should know…"></textarea></div>
+<button class="bsubmit" type="submit" data-en="Confirm Booking →" data-bn="বুকিং নিশ্চিত করুন →">Confirm Booking →</button>
+<p class="bnote" data-en="Demo booking form — submitting shows a sample Booking ID on this page only. No data is sent or saved yet." data-bn="Demo বুকিং ফর্ম — সাবমিট করলে শুধু এই পেজেই নমুনা Booking ID দেখাবে। এখনো কোনো তথ্য পাঠানো বা সংরক্ষণ হয় না।">Demo booking form — submitting shows a sample Booking ID on this page only. No data is sent or saved yet.</p>
+</form>
+<div class="bsuccess" id="bk1success">
+<div class="tick">✓</div>
+<h3 data-en="Booking received!" data-bn="বুকিং পেয়েছি!">Booking received!</h3>
+<p id="bk1summary"></p>
+<div class="bid" id="bk1bid">KH-000000</div>
+<p data-en="Please save your Booking ID. (Demo — real confirmation will come once the live system is connected.)" data-bn="আপনার Booking ID সংরক্ষণ করুন। (Demo — আসল সিস্টেম চালু হলে নিশ্চিতকরণ পাঠানো হবে।)">Please save your Booking ID. (Demo — real confirmation will come once the live system is connected.)</p>
+<br><button class="bagain" onclick="resetBooking('bk1')" data-en="Make another booking" data-bn="আরেকটি বুকিং করুন">Make another booking</button>
+</div></div>
+</div></div>
+
+<div class="bdesign" id="bd2">
+<div class="bhead"><div class="pkick" data-en="— BOOKING" data-bn="— বুকিং">— BOOKING</div>
+<h2 data-en="Easy <span>online booking</span>" data-bn="সহজ <span>অনলাইন বুকিং</span>">Easy <span>online booking</span></h2>
+<p data-en="Three simple steps — done in minutes, right here on the website." data-bn="তিনটি সহজ ধাপ — মিনিটেই শেষ, ওয়েবসাইটেই।">Three simple steps — done in minutes, right here on the website.</p>
+<span class="bdemo">SAMPLE / DEMO</span></div>
+<div class="bsteps">
+<div class="bstep"><div class="num">1</div><h3 data-en="Fill the form" data-bn="ফর্ম পূরণ করুন">Fill the form</h3><p data-en="Your name, mobile and chosen service" data-bn="আপনার নাম, মোবাইল ও পছন্দের সার্ভিস">Your name, mobile and chosen service</p></div>
+<div class="bstep"><div class="num">2</div><h3 data-en="Get Booking ID" data-bn="Booking ID পান">Get Booking ID</h3><p data-en="Instant confirmation on this page" data-bn="এই পেজেই সাথে সাথে নিশ্চিতকরণ">Instant confirmation on this page</p></div>
+<div class="bstep"><div class="num">3</div><h3 data-en="We contact you" data-bn="আমরা যোগাযোগ করব">We contact you</h3><p data-en="Our team confirms the details with you" data-bn="আমাদের টিম বিস্তারিত নিশ্চিত করবে">Our team confirms the details with you</p></div>
+</div>
+<div class="bcard">
+<form class="fgrid" id="bk2form" novalidate onsubmit="return submitBooking(event,'bk2')">
+<div class="field"><label data-en="Full name <i>*</i>" data-bn="পুরো নাম <i>*</i>">Full name <i>*</i></label>
+<input id="bk2name" type="text" autocomplete="name" data-en-ph="e.g. Md. Rahim" data-bn-ph="যেমন: মোঃ রহিম" placeholder="e.g. Md. Rahim">
+<span class="ferr" id="bk2name-e" data-en="Please enter your name." data-bn="অনুগ্রহ করে আপনার নাম লিখুন।">Please enter your name.</span></div>
+<div class="field"><label data-en="Mobile number <i>*</i>" data-bn="মোবাইল নম্বর <i>*</i>">Mobile number <i>*</i></label>
+<input id="bk2mobile" type="tel" autocomplete="tel" inputmode="tel" data-en-ph="e.g. 057 000 0000" data-bn-ph="যেমন: 057 000 0000" placeholder="e.g. 057 000 0000">
+<span class="ferr" id="bk2mobile-e" data-en="Please enter a valid mobile number (at least 9 digits)." data-bn="সঠিক মোবাইল নম্বর লিখুন (কমপক্ষে ৯ ডিজিট)।">Please enter a valid mobile number (at least 9 digits).</span></div>
+<div class="field"><label data-en="Email" data-bn="ইমেইল">Email</label>
+<input id="bk2email" type="email" autocomplete="email" data-en-ph="e.g. you@email.com" data-bn-ph="যেমন: you@email.com" placeholder="e.g. you@email.com">
+<span class="ferr" id="bk2email-e" data-en="Please enter a valid email address." data-bn="সঠিক ইমেইল ঠিকানা লিখুন।">Please enter a valid email address.</span></div>
+<div class="field"><label data-en="Select service <i>*</i>" data-bn="সার্ভিস বেছে নিন <i>*</i>">Select service <i>*</i></label>
+<select id="bk2service">
+<option value="" data-en="— Choose a service —" data-bn="— সার্ভিস বেছে নিন —">— Choose a service —</option>
+<option value="Investor License & Business Setup" data-en="Investor License & Business Setup" data-bn="ইনভেস্টর লাইসেন্স ও বিজনেস সেটআপ">Investor License & Business Setup</option>
+<option value="Umrah Package" data-en="Umrah Package" data-bn="ওমরাহ প্যাকেজ">Umrah Package</option>
+<option value="Visa Processing" data-en="Visa Processing" data-bn="ভিসা প্রসেসিং">Visa Processing</option>
+<option value="Air Ticketing" data-en="Air Ticketing" data-bn="এয়ার টিকেটিং">Air Ticketing</option>
+<option value="Tour Package" data-en="Tour Package" data-bn="ট্যুর প্যাকেজ">Tour Package</option>
+<option value="Digital Services" data-en="Digital Services" data-bn="ডিজিটাল সার্ভিস">Digital Services</option>
+<option value="Other" data-en="Other" data-bn="অন্যান্য">Other</option>
+</select>
+<span class="ferr" id="bk2service-e" data-en="Please select a service." data-bn="অনুগ্রহ করে একটি সার্ভিস বেছে নিন।">Please select a service.</span></div>
+<div class="field"><label data-en="Preferred date <i>*</i>" data-bn="পছন্দের তারিখ <i>*</i>">Preferred date <i>*</i></label>
+<input id="bk2date" type="date">
+<span class="ferr" id="bk2date-e" data-en="Please choose a date (today or later)." data-bn="তারিখ বেছে নিন (আজ বা পরের)।">Please choose a date (today or later).</span></div>
+<div class="field"><label data-en="Number of persons <i>*</i>" data-bn="কতজন ব্যক্তি <i>*</i>">Number of persons <i>*</i></label>
+<input id="bk2persons" type="number" min="1" max="100" value="1">
+<span class="ferr" id="bk2persons-e" data-en="Please enter 1 to 100 persons." data-bn="১ থেকে ১০০ জনের মধ্যে লিখুন।">Please enter 1 to 100 persons.</span></div>
+<div class="field full"><label data-en="Your message" data-bn="আপনার বার্তা">Your message</label>
+<textarea id="bk2message" data-en-ph="Write anything we should know…" data-bn-ph="যা জানানো দরকার লিখুন…" placeholder="Write anything we should know…"></textarea></div>
+<button class="bsubmit" type="submit" data-en="Confirm Booking →" data-bn="বুকিং নিশ্চিত করুন →">Confirm Booking →</button>
+<p class="bnote" data-en="Demo booking form — submitting shows a sample Booking ID on this page only. No data is sent or saved yet." data-bn="Demo বুকিং ফর্ম — সাবমিট করলে শুধু এই পেজেই নমুনা Booking ID দেখাবে। এখনো কোনো তথ্য পাঠানো বা সংরক্ষণ হয় না।">Demo booking form — submitting shows a sample Booking ID on this page only. No data is sent or saved yet.</p>
+</form>
+<div class="bsuccess" id="bk2success">
+<div class="tick">✓</div>
+<h3 data-en="Booking received!" data-bn="বুকিং পেয়েছি!">Booking received!</h3>
+<p id="bk2summary"></p>
+<div class="bid" id="bk2bid">KH-000000</div>
+<p data-en="Please save your Booking ID. (Demo — real confirmation will come once the live system is connected.)" data-bn="আপনার Booking ID সংরক্ষণ করুন। (Demo — আসল সিস্টেম চালু হলে নিশ্চিতকরণ পাঠানো হবে।)">Please save your Booking ID. (Demo — real confirmation will come once the live system is connected.)</p>
+<br><button class="bagain" onclick="resetBooking('bk2')" data-en="Make another booking" data-bn="আরেকটি বুকিং করুন">Make another booking</button>
+</div></div>
+</div>
+
+</div></div>
+
 <footer><b>KH DREAM SERVICES LTD</b><br>Riyadh | Jeddah | Jubail<br><span id="foot">Choose Design 1, 2 or 3 — tell us which one you like.</span></footer>
 
 <script>
@@ -205,7 +377,41 @@ function ptab(n,cat,btn){btn.parentElement.querySelectorAll('button').forEach(b=
 document.querySelectorAll('#prows'+n+' .prow').forEach(r=>{r.style.display=(cat==='umrah'||r.dataset.cat.includes(cat))?'flex':'none'})}
 function groupSave(on){document.querySelectorAll('[data-price]').forEach(e=>{const v=+e.dataset.price;e.textContent=Math.round(on?v*.85:v).toLocaleString('en-US')});
 document.querySelectorAll('.toggle input').forEach(i=>i.checked=on)}
-function applyPricingLang(l){document.querySelectorAll('[data-en]').forEach(e=>{e.innerHTML=e.dataset[l]})}
+function applyPricingLang(l){document.querySelectorAll('[data-en]').forEach(e=>{e.innerHTML=e.dataset[l]});document.querySelectorAll('[data-en-ph]').forEach(e=>{e.placeholder=e.dataset[l+'Ph']})}
+
+
+function bshow(n){[1,2].forEach(i=>{document.getElementById('bd'+i).classList.toggle('on',i===n);document.getElementById('bb'+i).classList.toggle('on',i===n)})}
+function bkErr(id,bad){const e=document.getElementById(id);e.classList.toggle('err',bad);document.getElementById(id+'-e').classList.toggle('on',bad);return !bad}
+function submitBooking(ev,p){ev.preventDefault();
+const name=document.getElementById(p+'name').value.trim();
+const mobile=document.getElementById(p+'mobile').value.replace(/[^0-9]/g,'');
+const email=document.getElementById(p+'email').value.trim();
+const svc=document.getElementById(p+'service');
+const date=document.getElementById(p+'date').value;
+const persons=+document.getElementById(p+'persons').value;
+const today=new Date();today.setHours(0,0,0,0);
+let ok=true;
+ok=bkErr(p+'name',name.length<2)&&ok;
+ok=bkErr(p+'mobile',mobile.length<9)&&ok;
+ok=bkErr(p+'email',email!==''&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))&&ok;
+ok=bkErr(p+'service',!svc.value)&&ok;
+ok=bkErr(p+'date',!date||new Date(date+'T00:00:00')<today)&&ok;
+ok=bkErr(p+'persons',!(persons>=1&&persons<=100))&&ok;
+if(!ok)return false;
+const id='KH-'+Math.random().toString(36).slice(2,8).toUpperCase();
+document.getElementById(p+'bid').textContent=id;
+const svcName=svc.options[svc.selectedIndex].textContent;
+document.getElementById(p+'summary').textContent=(curLang==='bn'
+?`ধন্যবাদ ${name}! ${svcName} — ${persons} জন, তারিখ ${date}।`
+:`Thank you ${name}! ${svcName} — ${persons} person(s), date ${date}.`);
+document.getElementById(p+'form').style.display='none';
+document.getElementById(p+'success').classList.add('on');
+document.getElementById(p+'success').scrollIntoView({behavior:'smooth',block:'center'});
+return false}
+function resetBooking(p){const f=document.getElementById(p+'form');f.reset();f.style.display='';
+document.getElementById(p+'success').classList.remove('on');
+f.querySelectorAll('.err').forEach(e=>e.classList.remove('err'));
+f.querySelectorAll('.ferr').forEach(e=>e.classList.remove('on'))}
 
 let curLang='en';
 function show(n){[1,2,3].forEach(i=>{document.getElementById('s'+i).classList.toggle('on',i===n);document.getElementById('b'+i).classList.toggle('on',i===n)})}
@@ -213,4 +419,5 @@ const L={en:{h:'What our <span>clients say</span>',s:'Investor, Visa, Air Ticket
 bn:{h:'আমাদের <span>ক্লায়েন্টরা যা বলেন</span>',s:'রিয়াদ, জেদ্দা ও জুবাইল জুড়ে ইনভেস্টর, ভিসা, এয়ার টিকিটিং ও ট্যুর ক্লায়েন্টদের মতামত।',n:'Demo / sample মতামত — আসল ক্লায়েন্ট রিভিউ এলে এগুলো বদলে দেওয়া হবে।',f:'Design 1, 2 নাকি 3 — কোনটা পছন্দ বলো।',d3h:'ক্লায়েন্ট রিভিউ',d3p:'সৌদি আরব জুড়ে ইনভেস্টর, ভিসা, এয়ার টিকিটিং ও ট্যুর ক্লায়েন্টদের মতামত।'}};
 function setLang(l){curLang=l;document.getElementById('h1').innerHTML=L[l].h;document.getElementById('sub').textContent=L[l].s;document.getElementById('note').textContent=L[l].n;document.getElementById('foot').textContent=L[l].f;document.getElementById('d3h').textContent=L[l].d3h;document.getElementById('d3p').textContent=L[l].d3p;
 document.getElementById('len').classList.toggle('on',l==='en');document.getElementById('lbn').classList.toggle('on',l==='bn');document.documentElement.lang=l==='bn'?'bn':'en';applyPricingLang(l)}
+document.querySelectorAll('input[type=date]').forEach(e=>{e.min=new Date().toISOString().slice(0,10)});
 </script></body></html>
