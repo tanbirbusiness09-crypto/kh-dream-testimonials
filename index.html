@@ -51,49 +51,52 @@ section{display:none;padding:26px 0 54px}section.on{display:block}
 @media(max-width:560px){.card1,.card2,.card3{height:198px}}
 
 
-/* Umrah Pricing */
-.pricing{padding:64px 18px 70px;background:linear-gradient(180deg,#fffaf0,#f7f9fc)}
+/* Umrah Pricing — screenshot layout, subtle Hajj/Umrah vibe */
+.pricing{padding:64px 18px 70px;background:#f6f7f9}
 .pwrap{max-width:1240px;margin:auto}
-.phead{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:22px}
-.pkick{color:#b8860b;font-weight:800;letter-spacing:2px;font-size:12px}
-.phead h2{font-size:clamp(30px,4.5vw,48px);line-height:1.25}.phead h2 span{color:#ed1c2e}
+.phead{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;margin-bottom:26px}
+.pkick{color:#ed1c2e;font-weight:800;letter-spacing:1px;font-size:13px}
+.phead h2{font-size:clamp(30px,4.5vw,48px);line-height:1.25;color:#111}.phead h2 span{color:#ed1c2e}
 .phead p{color:#5b6b8c;line-height:1.7;margin-top:6px}
 .pswitch{display:flex;gap:10px;justify-content:center;margin:8px 0 24px;flex-wrap:wrap}
-.pswitch button{border:1px solid #e5d5a8;background:#fff;color:#172653;padding:11px 22px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit}
-.pswitch button.on{background:#172653;color:#f5c542;border-color:#172653}
+.pswitch button{border:1px solid #d5dbe8;background:#fff;color:#172653;padding:11px 22px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit}
+.pswitch button.on{background:#172653;color:#fff;border-color:#172653}
 .pdesign{display:none}.pdesign.on{display:block}
-.tabs{display:flex;gap:6px;background:#fff;border:1px solid #e8e0c8;border-radius:999px;padding:5px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;background:#fff;border:1px solid #e3e8f2;border-radius:999px;padding:5px;flex-wrap:wrap;box-shadow:0 6px 18px rgba(23,38,83,.06)}
 .tabs button{border:0;background:transparent;padding:10px 18px;border-radius:999px;font-weight:700;color:#43536f;cursor:pointer;font-family:inherit}
 .tabs button.on{background:#172653;color:#fff}
-.toggle{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e8e0c8;border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px}
+.toggle{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e3e8f2;border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px}
 .toggle input{appearance:none;width:44px;height:24px;border-radius:999px;background:#d5dbe8;position:relative;cursor:pointer;outline:none;flex-shrink:0}
-.toggle input:checked{background:#b8860b}.toggle input:before{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#fff;top:3px;left:3px;transition:.25s}
+.toggle input:checked{background:#172653}.toggle input:before{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#fff;top:3px;left:3px;transition:.25s}
 .toggle input:checked:before{left:23px}
 .off{background:#fff3cd;color:#8a6508;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800}
 .pgrid{display:grid;grid-template-columns:400px 1fr;gap:22px;align-items:stretch}
-.featured{border-radius:180px 180px 26px 26px;overflow:hidden;position:relative;color:#fff;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding:34px 30px;background:linear-gradient(180deg,rgba(16,28,61,.05),rgba(16,28,61,.92) 62%),url('https://sarainternationaltravel.com/wp-content/uploads/2024/10/Makkah-1024x576.jpeg') center/cover;border:3px solid #d4af37;box-shadow:0 24px 50px rgba(23,38,83,.25)}
-.featured .moon{position:absolute;top:26px;right:34px;font-size:34px;color:#f5c542;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.featured{border-radius:26px;overflow:hidden;position:relative;color:#fff;min-height:560px;display:flex;flex-direction:column;justify-content:center;padding:38px 34px;background:linear-gradient(165deg,#123a7d,#0a2a63 70%);box-shadow:0 24px 50px rgba(23,38,83,.22)}
+.featured:before{content:"";position:absolute;inset:auto 0 0 0;height:46%;background:url('https://sarainternationaltravel.com/wp-content/uploads/2024/10/Makkah-1024x576.jpeg') center 72%/cover;opacity:.34;-webkit-mask-image:linear-gradient(180deg,transparent,#000 55%);mask-image:linear-gradient(180deg,transparent,#000 55%)}
+.featured>*{position:relative;z-index:1}
+.featured .moon{position:absolute;top:24px;right:30px;font-size:30px;color:#f5c542;z-index:2}
 .offer{display:inline-block;background:#ed1c2e;color:#fff;border-radius:999px;padding:5px 14px;font-size:12px;font-weight:800;width:max-content}
-.featured h3{font-size:30px;line-height:1.35;margin:14px 0 6px}.featured .fsub{opacity:.85;line-height:1.6}
-.price{font-size:52px;font-weight:800;margin:18px 0}.price small{font-size:15px;color:#f5c542}.price span{font-size:14px;font-weight:600;opacity:.85}
-.feat{list-style:none;padding:0;line-height:2.1;font-size:15px}.feat li:before{content:"✓ ";color:#f5c542;font-weight:800}
-.book{display:block;text-align:center;background:#ed1c2e;color:#fff;text-decoration:none;font-weight:800;padding:16px;border-radius:999px;margin-top:22px}
-.rows{display:flex;flex-direction:column;gap:18px}
-.prow{background:#fff;border:1px solid #eee3c2;border-radius:22px;padding:22px 26px;display:flex;gap:20px;align-items:center;box-shadow:0 10px 28px rgba(23,38,83,.06)}
-.thumb{width:86px;height:86px;border-radius:50px 50px 16px 16px;object-fit:cover;border:2px solid #d4af37;flex-shrink:0}
-.prow h3{font-size:21px;margin-bottom:8px}.prow ul{list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap;color:#5b6b8c;font-size:13.5px;line-height:1.7}
-.prow li:before{content:"✓ ";color:#b8860b;font-weight:800}
-.pbuy{margin-left:auto;text-align:right;flex-shrink:0}.pbuy .amt{font-size:30px;font-weight:800}.pbuy .amt small{font-size:13px;color:#ed1c2e}
+.featured h3{font-size:30px;line-height:1.35;margin:16px 0 6px}.featured .fsub{opacity:.85;line-height:1.6}
+.price{font-size:52px;font-weight:800;margin:20px 0}.price small{font-size:15px;color:#f5c542}.price span{font-size:14px;font-weight:600;opacity:.85}
+.feat{list-style:none;padding:0;line-height:2.15;font-size:15px}.feat li:before{content:"✓ ";color:#f5c542;font-weight:800}
+.book{display:block;text-align:center;background:#ed1c2e;color:#fff;text-decoration:none;font-weight:800;padding:16px;border-radius:999px;margin-top:24px}
+.rows{display:flex;flex-direction:column;gap:18px;justify-content:space-between}
+.prow{background:#fff;border:1px solid #e8ecf3;border-radius:22px;padding:26px 30px;display:flex;gap:20px;align-items:center;box-shadow:0 10px 28px rgba(23,38,83,.05);flex:1}
+.thumb{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #e9d9a6;flex-shrink:0;background:#eef3fc}
+.prow h3{font-size:21px;margin-bottom:8px;color:#172653}.prow ul{list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap;color:#5b6b8c;font-size:13.5px;line-height:1.7}
+.prow li:before{content:"✓ ";color:#c9a227;font-weight:800}
+.pbuy{margin-left:auto;text-align:right;flex-shrink:0}.pbuy .amt{font-size:30px;font-weight:800;color:#172653}.pbuy .amt small{font-size:13px;color:#ed1c2e}
 .pbuy a{display:inline-block;margin-top:10px;background:#172653;color:#fff;text-decoration:none;font-weight:700;padding:11px 22px;border-radius:999px}
-/* Design 2 dark */
-.pdark{background:linear-gradient(rgba(10,18,42,.93),rgba(10,18,42,.96)),url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg/1280px-Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg') center/cover;border-radius:34px;padding:36px 30px;color:#fff;border:1px solid #d4af37}
-.pdark .tabs,.pdark .toggle{background:rgba(255,255,255,.08);border-color:rgba(212,175,55,.5);color:#fff}
-.pdark .tabs button{color:#dbe3f5}.pdark .tabs button.on{background:#d4af37;color:#101c3d}
-.pdark .featured{min-height:520px}
-.pdark .prow{background:rgba(255,255,255,.07);border-color:rgba(212,175,55,.45);color:#fff;backdrop-filter:none}
-.pdark .prow ul{color:#c9d3ea}.pdark .pbuy a{background:#d4af37;color:#101c3d}.pdark .pbuy .amt small{color:#f5c542}
-.pattern{text-align:center;color:#d4af37;letter-spacing:10px;margin-bottom:16px;font-size:18px}
-@media(max-width:900px){.pgrid{grid-template-columns:1fr}.featured{min-height:500px}.prow{flex-wrap:wrap}.pbuy{margin-left:0;text-align:left}}
+/* Design 2 — same layout, stronger vibe */
+.pvibe{background:linear-gradient(180deg,#fffaf0,#fff);border:1px solid #eee3c2;border-radius:34px;padding:34px 30px}
+.pvibe .pkick{color:#b8860b}
+.pvibe .featured{background:linear-gradient(180deg,rgba(10,32,74,.82),rgba(10,32,74,.96) 68%),url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg/1280px-Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg') center/cover;border:2px solid #d4af37}
+.pvibe .featured:before{display:none}
+.pvibe .thumb{border-radius:32px 32px 14px 14px;width:70px;height:76px;border-color:#d4af37}
+.pvibe .prow{border-color:#eee3c2}
+.pvibe .tabs button.on{background:#b8860b}
+.pattern{text-align:center;color:#d4af37;letter-spacing:10px;margin-bottom:14px;font-size:16px}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr}.featured{min-height:500px}.prow{flex-wrap:wrap;padding:22px}.pbuy{margin-left:0;text-align:left}.pvibe{padding:24px 16px}}
 
 footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font-size:13px;line-height:1.8}footer b{color:#fff}
 </style></head><body>
@@ -134,7 +137,7 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 
 <div class="phead"><div><div class="pkick" data-en="— PRICING ☾" data-bn="— প্রাইসিং ☾">— PRICING ☾</div>
 <h2 data-en="Transparent <span>Pricing Plans</span>" data-bn="স্বচ্ছ <span>প্রাইসিং প্ল্যান</span>">Transparent <span>Pricing Plans</span></h2>
-<p data-en="No hidden fees. Choose a plan for your sacred journey to Makkah & Madinah." data-bn="কোনো লুকানো ফি নেই। মক্কা ও মদিনার পবিত্র সফরের জন্য আপনার প্রয়োজনমতো প্ল্যান বেছে নিন।">No hidden fees. Choose a plan for your sacred journey to Makkah & Madinah.</p></div>
+<p data-en="No hidden fees. Choose the plan you need." data-bn="কোনো লুকানো ফি নেই। আপনার প্রয়োজনমতো প্ল্যান বেছে নিন।">No hidden fees. Choose the plan you need.</p></div>
 <div style="display:flex;gap:12px;flex-wrap:wrap"><div class="tabs" data-tabs="1">
 <button class="on" onclick="ptab(1,'umrah',this)" data-en="Umrah Package" data-bn="ওমরাহ প্যাকেজ">Umrah Package</button>
 <button onclick="ptab(1,'visa',this)" data-en="Visa Service" data-bn="ভিসা সার্ভিস">Visa Service</button>
@@ -143,7 +146,7 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 <div class="pgrid">
 <div class="featured"><div class="moon">☾</div><span class="offer" data-en="Special Offer" data-bn="বিশেষ অফার">Special Offer</span>
 <h3 data-en="Umrah Visa & Air Ticket" data-bn="ওমরাহ ভিসা এবং এয়ার টিকেট">Umrah Visa & Air Ticket</h3>
-<p class="fsub" data-en="Umrah visa and flight ticket support — Makkah & Madinah" data-bn="ওমরাহ ভিসা এবং ফ্লাইট টিকেট সহায়তা — মক্কা ও মদিনা">Umrah visa and flight ticket support — Makkah & Madinah</p>
+<p class="fsub" data-en="Umrah visa and flight ticket support" data-bn="ওমরাহ ভিসা এবং ফ্লাইট টিকেট সহায়তা">Umrah visa and flight ticket support</p>
 <div class="price"><small>BDT</small> <span data-price="110000">110,000</span> <span data-en="/ person" data-bn="ব্যক্তি">/ person</span></div>
 <ul class="feat">
 <li data-en="Umrah visa processing" data-bn="ওমরাহ ভিসার প্রক্রিয়াকরণ">Umrah visa processing</li>
@@ -155,11 +158,11 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 </div></div></div>
 
 <div class="pdesign " id="pd2">
-<div class="pdark">
+<div class="pvibe">
 <div class="pattern">☾ ✦ ☾ ✦ ☾</div>
 <div class="phead"><div><div class="pkick" data-en="— PRICING ☾" data-bn="— প্রাইসিং ☾">— PRICING ☾</div>
 <h2 data-en="Transparent <span>Pricing Plans</span>" data-bn="স্বচ্ছ <span>প্রাইসিং প্ল্যান</span>">Transparent <span>Pricing Plans</span></h2>
-<p data-en="No hidden fees. Choose a plan for your sacred journey to Makkah & Madinah." data-bn="কোনো লুকানো ফি নেই। মক্কা ও মদিনার পবিত্র সফরের জন্য আপনার প্রয়োজনমতো প্ল্যান বেছে নিন।">No hidden fees. Choose a plan for your sacred journey to Makkah & Madinah.</p></div>
+<p data-en="No hidden fees. Choose the plan you need." data-bn="কোনো লুকানো ফি নেই। আপনার প্রয়োজনমতো প্ল্যান বেছে নিন।">No hidden fees. Choose the plan you need.</p></div>
 <div style="display:flex;gap:12px;flex-wrap:wrap"><div class="tabs" data-tabs="2">
 <button class="on" onclick="ptab(2,'umrah',this)" data-en="Umrah Package" data-bn="ওমরাহ প্যাকেজ">Umrah Package</button>
 <button onclick="ptab(2,'visa',this)" data-en="Visa Service" data-bn="ভিসা সার্ভিস">Visa Service</button>
@@ -168,7 +171,7 @@ footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font
 <div class="pgrid">
 <div class="featured"><div class="moon">☾</div><span class="offer" data-en="Special Offer" data-bn="বিশেষ অফার">Special Offer</span>
 <h3 data-en="Umrah Visa & Air Ticket" data-bn="ওমরাহ ভিসা এবং এয়ার টিকেট">Umrah Visa & Air Ticket</h3>
-<p class="fsub" data-en="Umrah visa and flight ticket support — Makkah & Madinah" data-bn="ওমরাহ ভিসা এবং ফ্লাইট টিকেট সহায়তা — মক্কা ও মদিনা">Umrah visa and flight ticket support — Makkah & Madinah</p>
+<p class="fsub" data-en="Umrah visa and flight ticket support" data-bn="ওমরাহ ভিসা এবং ফ্লাইট টিকেট সহায়তা">Umrah visa and flight ticket support</p>
 <div class="price"><small>BDT</small> <span data-price="110000">110,000</span> <span data-en="/ person" data-bn="ব্যক্তি">/ person</span></div>
 <ul class="feat">
 <li data-en="Umrah visa processing" data-bn="ওমরাহ ভিসার প্রক্রিয়াকরণ">Umrah visa processing</li>
