@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KH DREAM — Client Testimonials | ক্লায়েন্টদের মতামত</title>
+<meta name="description" content="KH DREAM SERVICES LTD client testimonials design showcase — Investor, Visa, Air Ticketing and Tour services in Saudi Arabia.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,'Hind Siliguri',sans-serif;color:#172653;background:#f7f9fc;overflow-x:hidden}
+header{background:#101c3d;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.5px}.logo span{color:#ed1c2e}.tag{font-size:11px;letter-spacing:2px;opacity:.75}
+.lang button,.switch button{border:1px solid #d5dbe8;background:#fff;color:#172653;padding:8px 14px;border-radius:999px;font-weight:700;cursor:pointer;font-family:inherit}
+.lang button.on,.switch button.on{background:#ed1c2e;color:#fff;border-color:#ed1c2e}
+.hero{text-align:center;padding:44px 18px 10px}.pill{display:inline-block;border:1px solid #f3c2c7;color:#ed1c2e;background:#fff;border-radius:999px;padding:5px 14px;font-size:11px;font-weight:800;letter-spacing:2px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.25;margin:14px 0 8px}h1 span{color:#ed1c2e}.sub{color:#5b6b8c;max-width:640px;margin:auto;line-height:1.7}
+.switch{display:flex;gap:10px;justify-content:center;margin:26px 12px 6px;flex-wrap:wrap}.switch button{padding:11px 22px;font-size:15px}
+.note{text-align:center;color:#8a97b3;font-size:13px;padding:8px}
+section{display:none;padding:26px 0 54px}section.on{display:block}
+.marquee{overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;animation:left 70s linear infinite}.track.rev{animation:right 70s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+@keyframes left{to{transform:translateX(-50%)}}@keyframes right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}}
+/* Design 1 grid */
+.gridwrap{border-top:1px solid #dde3ef;border-bottom:1px solid #dde3ef;background:#fff}
+.gridwrap .row2{border-top:1px solid #dde3ef}
+.card1{width:min(400px,86vw);min-height:190px;flex-shrink:0;padding:24px;border-right:1px solid #dde3ef;display:flex;flex-direction:column}
+.who{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.av{width:42px;height:42px;border-radius:50%;background:#172653;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
+.av.r{background:#ed1c2e}.name{font-weight:700;font-size:14px}.meta{font-size:12px;color:#7c8aa8}
+.card1 p{font-size:14.5px;line-height:1.65;color:#43536f}.card1 b{color:#ed1c2e}
+.sample{margin-top:auto;padding-top:10px;font-size:10px;letter-spacing:2px;color:#b0bace;font-weight:800}
+/* Design 2 small cards */
+.card2{width:264px;flex-shrink:0;background:#fff;border:1px solid #e3e8f2;border-radius:16px;padding:16px;margin:8px;box-shadow:0 6px 18px rgba(23,38,83,.06)}
+.card2 p{font-size:13.5px;line-height:1.6;color:#43536f;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.stars{color:#f5a623;letter-spacing:2px;margin:6px 0}
+footer{background:#101c3d;color:#c9d3ea;text-align:center;padding:26px 16px;font-size:13px;line-height:1.8}footer b{color:#fff}
+</style></head><body>
+<header><div><div class="logo">KH <span>DREAM</span></div><div class="tag">DREAM • TRUST • SUCCESS</div></div>
+<div class="lang"><button id="len" class="on" onclick="setLang('en')">English</button> <button id="lbn" onclick="setLang('bn')">বাংলা</button></div></header>
+
+<div class="hero"><span class="pill">TESTIMONIAL</span>
+<h1 id="h1">What our <span>clients say</span></h1>
+<p class="sub" id="sub">Investor, Visa, Air Ticketing and Tour clients across Riyadh, Jeddah and Jubail.</p>
+<div class="switch"><button id="b1" class="on" onclick="show(1)">Design 1</button><button id="b2" onclick="show(2)">Design 2</button></div>
+<p class="note" id="note">Demo / sample testimonials — real client reviews will replace these.</p></div>
+
+<section id="s1" class="on"><div class="gridwrap">
+<div class="marquee"><div class="track" id="r1"></div></div>
+<div class="marquee row2"><div class="track rev" id="r2"></div></div>
+</div></section>
+
+<section id="s2">
+<div class="marquee"><div class="track" id="r3"></div></div>
+<div class="marquee"><div class="track rev" id="r4"></div></div>
+</section>
+
+<footer><b>KH DREAM SERVICES LTD</b><br>Riyadh | Jeddah | Jubail<br><span id="foot">Choose Design 1 or Design 2 — tell us which one you like.</span></footer>
+
+<script>
+const T=[
+["Mohammad Hasan","Employee, Jubail","আমার ভিসা প্রসেসিংয়ের সময় <b>KH DREAM</b> টিম নিয়মিত যোগাযোগ রেখেছে এবং প্রতিটি ধাপ পরিষ্কারভাবে জানিয়েছে। ধন্যবাদ KH DREAM Services!"],
+["Tanvir Ahmed","Business Professional, Riyadh","<b>KH DREAM Services</b>-এর টিম খুবই সহযোগিতাপূর্ণ এবং প্রফেশনাল। Visa related কাজের জন্য তাদের কাছ থেকে ভালো সাপোর্ট পেয়েছি।"],
+["Md. Rahim","Business Owner, Riyadh","<b>KH DREAM Services</b> provided excellent support throughout my business documentation process. Their team was professional, responsive, and explained everything clearly."],
+["Fazly Rabby","Managing Director","Excellent corporate travel and visa support. The <b>KH DREAM</b> team handled every detail professionally and provided great assistance throughout the process."],
+["Ariful Islam","Investor, Riyadh","ইনভেস্টর লাইসেন্সের প্রতিটি ধাপ <b>KH DREAM</b> সুন্দরভাবে বুঝিয়ে দিয়েছে। MISA থেকে CR পর্যন্ত সব কাজ সময়মতো হয়েছে।"],
+["Shahidul Islam","Family Visa Client, Jeddah","মাত্র ২৪ ঘণ্টায় পুরো পরিবারের কাতার ভিসা সম্পন্ন হয়েছে। <b>KH DREAM</b>-এর সার্ভিসে আমি খুবই সন্তুষ্ট।"],
+["Kamrul Hasan","Air Ticket Client, Riyadh","টিকিটের দাম আর তারিখ বদলের বিষয়ে <b>KH DREAM</b> খুব দ্রুত সাহায্য করেছে। WhatsApp-এ উত্তর পেয়েছি সাথে সাথে।"],
+["Nasir Uddin","Tour Client, Jubail","ট্যুর প্যাকেজের হোটেল, ফ্লাইট সবকিছু ঠিকঠাক ছিল। পরিবার নিয়ে নিশ্চিন্তে ঘুরে এসেছি, ধন্যবাদ <b>KH DREAM</b>।"]];
+const ini=n=>n.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).slice(0,2).map(x=>x[0]).join('');
+function card1(t,i){return `<figure class="card1"><figcaption class="who"><div class="av ${i%2?'r':''}">${ini(t[0])}</div><div><div class="name">${t[0]}</div><div class="meta">${t[1]}</div></div></figcaption><p>“${t[2]}”</p><div class="sample">SAMPLE / DEMO</div></figure>`}
+function card2(t,i){return `<figure class="card2"><figcaption class="who"><div class="av ${i%2?'r':''}" style="width:34px;height:34px;font-size:12px">${ini(t[0])}</div><div><div class="name">${t[0]}</div><div class="meta">${t[1]}</div></div></figcaption><div class="stars">★★★★★</div><p>${t[2].replace(/<[^>]+>/g,'')}</p><div class="sample">SAMPLE / DEMO</div></figure>`}
+function fill(id,items,fn){const h=items.map(fn).join('');document.getElementById(id).innerHTML=h+h}
+fill('r1',T.slice(0,4),card1);fill('r2',T.slice(4),card1);
+fill('r3',T.slice(0,4),card2);fill('r4',T.slice(4),card2);
+function show(n){[1,2].forEach(i=>{document.getElementById('s'+i).classList.toggle('on',i===n);document.getElementById('b'+i).classList.toggle('on',i===n)})}
+const L={en:{h:'What our <span>clients say</span>',s:'Investor, Visa, Air Ticketing and Tour clients across Riyadh, Jeddah and Jubail.',n:'Demo / sample testimonials — real client reviews will replace these.',f:'Choose Design 1 or Design 2 — tell us which one you like.'},
+bn:{h:'আমাদের <span>ক্লায়েন্টরা যা বলেন</span>',s:'রিয়াদ, জেদ্দা ও জুবাইল জুড়ে ইনভেস্টর, ভিসা, এয়ার টিকিটিং ও ট্যুর ক্লায়েন্টদের মতামত।',n:'Demo / sample মতামত — আসল ক্লায়েন্ট রিভিউ এলে এগুলো বদলে দেওয়া হবে।',f:'Design 1 নাকি Design 2 — কোনটা পছন্দ বলো।'}};
+function setLang(l){document.getElementById('h1').innerHTML=L[l].h;document.getElementById('sub').textContent=L[l].s;document.getElementById('note').textContent=L[l].n;document.getElementById('foot').textContent=L[l].f;
+document.getElementById('len').classList.toggle('on',l==='en');document.getElementById('lbn').classList.toggle('on',l==='bn');document.documentElement.lang=l==='bn'?'bn':'en'}
+</script></body></html>
