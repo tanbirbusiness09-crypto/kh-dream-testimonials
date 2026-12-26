@@ -19,4 +19,9 @@ function khSetLang(l){localStorage.setItem("kh_lang",l);document.querySelectorAl
 function khToggleLang(){khSetLang(khLang()==="en"?"bn":"en")}
 function khEsc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function khTodayRiyadh(){return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Riyadh",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date())}
-function khSlots(date){const s=khSettings(),times=["10:00","11:00","14:00","16:00","18:00","20:00"];const riyadhNow=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Riyadh"}));return times.map(t=>{const[h,m]=t.split(":").map(Number);const booked=khBookings().filter(b=>b.date===date&&b.time===t&&!["Cancelled"].includes(b.status)).length;const past=date===khTodayRiyadh()&&(h*60+m)<=riyadhNow.getHours()*60+riyadhNow.getMinutes();return{time:t,disabled:past||booked>=Number(s.maxPerSlot||1)}})}
+function khSlots(date){const s=khSettings(),times=["10:00","11:00","12:00","14:00","15:00","16:00","17:00","18:00","19:00","20:00"];const riyadhNow=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Riyadh"}));return times.map(t=>{const[h,m]=t.split(":").map(Number);const booked=khBookings().filter(b=>b.date===date&&b.time===t&&!["Cancelled"].includes(b.status)).length;const past=date===khTodayRiyadh()&&(h*60+m)<=riyadhNow.getHours()*60+riyadhNow.getMinutes();return{time:t,disabled:past||booked>=Number(s.maxPerSlot||1)}})}
+
+function khTheme(){return localStorage.getItem("kh_theme")||"dark"}
+function khApplyTheme(t){localStorage.setItem("kh_theme",t);document.documentElement.dataset.theme=t;document.querySelectorAll(".themeBtn").forEach(b=>b.textContent=t==="dark"?"☀ Light":"🌙 Dark")}
+function khToggleTheme(){khApplyTheme(khTheme()==="dark"?"light":"dark")}
+function khFmtTime(t){let[h,m]=t.split(":").map(Number);const ap=h>=12?"PM":"AM";h=h%12||12;return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+" "+ap}

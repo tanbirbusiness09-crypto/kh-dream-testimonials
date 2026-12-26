@@ -1,72 +1,51 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Book an Appointment | KH DREAM SERVICES LTD</title><meta name="description" content="Book an appointment with KH DREAM SERVICES LTD for investor license, visa, travel and business services."><link rel="stylesheet" href="booking.css"></head>
-<body class="booking-page">
-<header class="top"><div class="topin"><a class="logo" href="index.html">KH <span>DREAM</span><small>SERVICES LTD</small></a><nav class="nav"><a href="index.html">Home</a><a class="on" href="booking.html" data-en="Book" data-bn="বুকিং">Book</a><a href="track.html" data-en="Track Appointment" data-bn="অ্যাপয়েন্টমেন্ট ট্র্যাক">Track Appointment</a><button class="lang" id="langBtn" onclick="khToggleLang()">বাংলা</button></nav></div></header>
-<main class="wrap booking-wrap">
-<form class="card booking-card" id="form" novalidate>
-<div class="booking-head"><div class="cal-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M9 16l2 2 4-4"/></svg></div><div><h1 data-en="Book an Appointment" data-bn="অ্যাপয়েন্টমেন্ট বুক করুন">Book an Appointment</h1><p data-en="Schedule a consultation with our expert team." data-bn="আমাদের বিশেষজ্ঞ টিমের সাথে পরামর্শের সময় ঠিক করুন।">Schedule a consultation with our expert team.</p></div></div>
-<div class="booking-divider"></div>
-
-<div class="field"><label data-en="Choose Your Service" data-bn="সার্ভিস বেছে নিন">Choose Your Service</label>
-<div class="combo"><input id="service" value="Investor License" autocomplete="off" aria-label="Choose Your Service"><span class="chev">⌄</span><div class="opts" id="opts"></div></div></div>
-
-<div class="field"><label data-en="Consultation Type" data-bn="পরামর্শের ধরন">Consultation Type</label><div class="radio-row">
-<label class="plain-radio"><input type="radio" name="type" value="Office Visit" checked onchange="typeChange()"><span data-en="Office Visit" data-bn="অফিসে আসব">Office Visit</span></label>
-<label class="plain-radio"><input type="radio" name="type" value="Online Consultation" onchange="typeChange()"><span data-en="Online" data-bn="অনলাইন">Online</span></label>
-<label class="plain-radio"><input type="radio" name="type" value="Phone Call" onchange="typeChange()"><span data-en="Phone Call" data-bn="ফোন কল">Phone Call</span></label></div></div>
-
-<div id="locBox" class="field"><label data-en="Select Location" data-bn="লোকেশন বেছে নিন">Select Location</label><div class="radio-row">
-<label class="plain-radio"><input type="radio" name="city" value="Riyadh" checked onchange="cityChange()"><span>Riyadh</span></label>
-<label class="plain-radio"><input type="radio" name="city" value="Jeddah" onchange="cityChange()"><span>Jeddah</span></label>
-<label class="plain-radio"><input type="radio" name="city" value="Jubail" onchange="cityChange()"><span>Jubail</span></label></div>
-<div class="branch-row"><select id="branch" aria-label="Office Branch"></select><small id="branchInfo"></small></div></div>
-
-<div class="grid2 booking-grid">
-<div class="field picker"><label data-en="Preferred Date" data-bn="পছন্দের তারিখ">Preferred Date</label>
-<button type="button" class="pill-input picker-btn" id="dateBtn" onclick="togglePanel('datePanel')"><span class="picker-ico">▦</span><span id="dateLabel" class="placeholder">Select date</span><span class="chev">⌄</span></button>
-<div class="dropdown-panel date-panel" id="datePanel"><div class="calhead"><button type="button" class="month-btn" onclick="moveMonth(-1)" aria-label="Previous month">‹</button><b id="calTitle"></b><button type="button" class="month-btn" onclick="moveMonth(1)" aria-label="Next month">›</button></div><div class="cal" id="cal"></div></div></div>
-
-<div class="field picker"><label data-en="Preferred Time" data-bn="পছন্দের সময়">Preferred Time</label>
-<button type="button" class="pill-input picker-btn" id="timeBtn" onclick="togglePanel('timePanel')"><span id="timeLabel" class="placeholder">Select time</span><span class="chev">⌄</span></button>
-<div class="dropdown-panel time-panel" id="timePanel"><div id="slots"></div></div></div>
-</div>
-
-<div class="grid2 booking-grid">
-<div class="field"><label data-en="Full Name" data-bn="পুরো নাম">Full Name</label><input id="name" class="pill-input" placeholder="Your full name" data-en-ph="Your full name" data-bn-ph="আপনার পুরো নাম" required></div>
-<div class="field"><label data-en="WhatsApp Number" data-bn="WhatsApp নম্বর">WhatsApp Number</label><input id="phone" class="pill-input" placeholder="+966 5X XXX XXXX" inputmode="tel" required></div>
-</div>
-
-<div class="field"><label data-en="Additional Information" data-bn="অতিরিক্ত তথ্য">Additional Information</label><textarea id="msg" rows="2" class="pill-input area" placeholder="Your requirements (optional)" data-en-ph="Your requirements (optional)" data-bn-ph="আপনার প্রয়োজন (ঐচ্ছিক)"></textarea></div>
-<label class="check"><input type="checkbox" id="consent"><span data-en="I agree to the Privacy Policy and consent to be contacted about this appointment." data-bn="আমি প্রাইভেসি পলিসিতে সম্মত এবং এই অ্যাপয়েন্টমেন্ট সম্পর্কে যোগাযোগে সম্মতি দিচ্ছি।">I agree to the Privacy Policy and consent to be contacted about this appointment.</span></label>
-<p class="err" id="err"></p>
-<button class="btn booking-submit" type="submit" data-en="Book Appointment →" data-bn="অ্যাপয়েন্টমেন্ট বুক করুন →">Book Appointment →</button>
-<p class="booking-note" data-en="Bookings are currently saved in this browser until the production database is connected." data-bn="প্রোডাকশন ডাটাবেস যুক্ত না হওয়া পর্যন্ত বুকিং আপাতত এই ব্রাউজারেই সেভ হবে।">Bookings are currently saved in this browser until the production database is connected.</p>
-</form>
-
-<section class="card booking-card success" id="success" style="display:none"><div class="tick">✓</div><h2 data-en="Appointment Request Received!" data-bn="অ্যাপয়েন্টমেন্টের অনুরোধ পেয়েছি!">Appointment Request Received!</h2><p data-en="Thank you for choosing KH DREAM SERVICES LTD. Our team will review your appointment request and contact you to confirm your booking." data-bn="KH DREAM SERVICES LTD বেছে নেওয়ার জন্য ধন্যবাদ। আমাদের টিম অনুরোধটি দেখে বুকিং নিশ্চিত করতে যোগাযোগ করবে।">Thank you for choosing KH DREAM SERVICES LTD. Our team will review your appointment request and contact you to confirm your booking.</p><div class="ref" id="sRef"></div><div class="details" id="sDetails"></div>
-<button class="btn navy" onclick="downloadSummary()" data-en="Download Booking Summary" data-bn="বুকিং সামারি ডাউনলোড">Download Booking Summary</button>
-<a class="btn ghost" id="trackLink" href="track.html" data-en="Track Appointment" data-bn="অ্যাপয়েন্টমেন্ট ট্র্যাক">Track Appointment</a>
-<a class="btn ghost" href="index.html" data-en="Back to Home" data-bn="হোমে ফিরুন">Back to Home</a></section>
-</main>
-<script src="booking-common.js"></script><script>
-let selDate="",selTime="",view=new Date();view.setDate(1);let lastBooking=null;
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Book an Appointment | KH DREAM SERVICES LTD</title><meta name="description" content="Book an appointment with KH DREAM SERVICES LTD - Investor License, Visa, Air Ticketing, Tour, Umrah and Digital services."><link rel="stylesheet" href="booking.css"></head><body>
+<header class="top"><div class="topin"><a class="logo" href="index.html">KH <span>DREAM</span><small>SERVICES LTD</small></a><nav class="nav"><a href="index.html">Home</a><a class="on" href="booking.html">Book</a><a class="" href="admin.html">Admin</a><a class="" href="track.html">Track</a><button class="themeBtn" onclick="khToggleTheme()">☀ Light</button><button id="langBtn" onclick="khToggleLang()">বাংলা</button></nav></div></header>
+<main class="wrap"><h1 data-en="Book an <span>Appointment</span>" data-bn="<span>অ্যাপয়েন্টমেন্ট</span> বুক করুন">Book an <span>Appointment</span></h1><p class="sub" data-en="Schedule a consultation with our expert team." data-bn="আমাদের বিশেষজ্ঞ টিমের সাথে পরামর্শের সময় ঠিক করুন।">Schedule a consultation with our expert team.</p>
+<div class="note" data-en="⚠ Interim system: bookings are saved in this browser only (localStorage) until the production database is connected. Do not use for real client bookings yet." data-bn="⚠ অন্তর্বর্তী সিস্টেম: প্রোডাকশন ডাটাবেস যুক্ত না হওয়া পর্যন্ত বুকিং শুধু এই ব্রাউজারেই সেভ হয়। এখনো আসল ক্লায়েন্ট বুকিংয়ে ব্যবহার করবেন না।">Interim system notice.</div>
+<form class="card" id="form" novalidate>
+<div class="grid2"><div class="field"><label data-en="Full Name *" data-bn="পুরো নাম *">Full Name *</label><input id="name" required placeholder="Your full name"></div>
+<div class="field"><label data-en="Contact / WhatsApp Number *" data-bn="যোগাযোগ / WhatsApp নম্বর *">Contact / WhatsApp Number *</label><input id="phone" required placeholder="+966 5X XXX XXXX" inputmode="tel"></div></div>
+<div class="field"><label data-en="Choose Your Service" data-bn="সার্ভিস বেছে নিন">Choose Your Service</label><input id="serviceSearch" list="services" placeholder="Investor License"><datalist id="services"></datalist></div>
+<div class="field"><label data-en="Consultation Type" data-bn="পরামর্শের ধরন">Consultation Type</label><div class="radios">
+<label><input type="radio" name="type" value="Office Visit" checked> Office Visit</label>
+<label><input type="radio" name="type" value="Online Consultation"> Online</label>
+<label><input type="radio" name="type" value="Phone Call"> Phone Call</label></div></div>
+<div id="locBox"><div class="field"><label data-en="Select Location" data-bn="লোকেশন বেছে নিন">Select Location</label><div class="radios">
+<label><input type="radio" name="city" value="Riyadh" checked> Riyadh</label>
+<label><input type="radio" name="city" value="Jeddah"> Jeddah</label>
+<label><input type="radio" name="city" value="Jubail"> Jubail</label></div></div>
+<div class="field"><label data-en="Select Branch" data-bn="শাখা বেছে নিন">Select Branch</label><select id="branch"></select><p class="small" id="branchInfo"></p></div></div>
+<div class="grid2"><div class="field"><label data-en="Preferred Date" data-bn="পছন্দের তারিখ">Preferred Date</label><input type="date" id="date" required></div>
+<div class="field"><label data-en="Preferred Time (Saudi Time)" data-bn="পছন্দের সময় (সৌদি সময়)">Preferred Time (Saudi Time)</label><select id="time" required></select></div></div>
+<div class="field"><label data-en="Additional Information (optional)" data-bn="অতিরিক্ত তথ্য (ঐচ্ছিক)">Additional Information (optional)</label><textarea id="notes" placeholder="Your requirements..."></textarea></div>
+<label class="consent"><input type="checkbox" id="consent"><span data-en="I agree to the privacy policy and consent to be contacted about this appointment. *" data-bn="আমি প্রাইভেসি পলিসিতে সম্মত এবং এই অ্যাপয়েন্টমেন্ট সম্পর্কে যোগাযোগে সম্মতি দিচ্ছি। *">I agree...</span></label>
+<p class="err" id="err"></p><br><button class="btn" type="submit" data-en="Request Appointment →" data-bn="অ্যাপয়েন্টমেন্টের অনুরোধ করুন →">Request Appointment →</button></form>
+<section class="card" id="success" style="display:none"><h2 class="ok">✅ Appointment Request Received!</h2><p class="sub">Thank you for choosing KH DREAM SERVICES LTD. Our team will review your appointment request and contact you to confirm your booking.</p><p><span class="badge">Pending Confirmation</span></p><div class="details" id="sDetails"></div>
+<p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn2" id="download">Download Booking Summary</button><a class="btn2" id="trackLink" href="track.html">Track Appointment</a><a class="btn2" href="index.html">Back to Home</a></p></section>
+</main><script src="booking-common.js"></script><script>
 const $=id=>document.getElementById(id);
-function fmtTime(t){let[h,m]=t.split(":").map(Number);const ap=h>=12?"PM":"AM";h=h%12||12;return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+" "+ap}
-function renderOpts(){const q=$("service").value.toLowerCase();const list=khSettings().services.filter(s=>s.toLowerCase().includes(q));$("opts").innerHTML=list.map(s=>`<button type="button" onclick="pickService('${s.replace(/'/g,"\\'")}')">${khEsc(s)}</button>`).join("")||"<button type=button>No service found</button>";$("opts").style.display="block"}
-function pickService(s){$("service").value=s;$("opts").style.display="none"}
-$("service").addEventListener("focus",renderOpts);$("service").addEventListener("input",renderOpts);
-function togglePanel(id){const p=$(id),open=p.classList.contains("open");document.querySelectorAll(".dropdown-panel").forEach(x=>x.classList.remove("open"));if(!open){p.classList.add("open");if(id==="timePanel")renderSlots()}}
-document.addEventListener("click",e=>{if(!e.target.closest(".combo"))$("opts").style.display="none";if(!e.target.closest(".picker"))document.querySelectorAll(".dropdown-panel").forEach(x=>x.classList.remove("open"))});
-function typeChange(){$("locBox").style.display=document.querySelector("input[name=type]:checked").value==="Office Visit"?"block":"none"}
-function cityChange(){const c=document.querySelector("input[name=city]:checked").value;$("branch").innerHTML=KH_BRANCHES.filter(b=>b.city===c).map(b=>`<option value="${khEsc(b.name)}">${khEsc(b.name)}</option>`).join("");branchChange()}
-function branchChange(){const b=KH_BRANCHES.find(x=>x.name===$("branch").value);$("branchInfo").textContent=b?b.address+" • "+b.phone:""}
-$("branch").addEventListener("change",branchChange);
-function moveMonth(n){view.setMonth(view.getMonth()+n);renderCal()}
-function renderCal(){const s=khSettings(),today=khTodayRiyadh(),max=new Date(today+"T12:00:00");max.setDate(max.getDate()+Number(s.bookingDays||60));$("calTitle").textContent=view.toLocaleString(khLang()==="bn"?"bn-BD":"en-US",{month:"long",year:"numeric"});let html=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(d=>`<div class="dow">${d}</div>`).join("");const first=new Date(view.getFullYear(),view.getMonth(),1),days=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();for(let i=0;i<first.getDay();i++)html+="<div></div>";for(let d=1;d<=days;d++){const dt=new Date(view.getFullYear(),view.getMonth(),d),iso=dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");const dis=iso<today||dt>max||dt.getDay()===Number(s.weeklyHoliday)||(s.holidays||[]).includes(iso);html+=`<button type="button" class="day ${iso===selDate?"sel":""}" ${dis?"disabled":""} onclick="pickDate('${iso}')">${d}</button>`}$("cal").innerHTML=html}
-function pickDate(d){selDate=d;selTime="";$("dateLabel").textContent=new Date(d+"T12:00:00").toLocaleDateString(khLang()==="bn"?"bn-BD":"en-GB",{day:"numeric",month:"short",year:"numeric"});$("dateLabel").classList.remove("placeholder");$("timeLabel").textContent="Select time";$("timeLabel").classList.add("placeholder");$("datePanel").classList.remove("open");renderCal();renderSlots()}
-function renderSlots(){$("slots").innerHTML=selDate?khSlots(selDate).map(s=>`<button type="button" class="time-option ${s.time===selTime?"sel":""}" ${s.disabled?"disabled":""} onclick="pickTime('${s.time}')">${fmtTime(s.time)}</button>`).join(""):"<div class='time-empty'>Select a date first / আগে তারিখ বেছে নিন</div>"}
-function pickTime(t){selTime=t;$("timeLabel").textContent=fmtTime(t);$("timeLabel").classList.remove("placeholder");$("timePanel").classList.remove("open");renderSlots()}
-function showErr(m){$("err").textContent=m;$("err").style.display="block";$("err").scrollIntoView({behavior:"smooth",block:"center"})}
-$("form").addEventListener("submit",e=>{e.preventDefault();const service=$("service").value.trim(),type=document.querySelector("input[name=type]:checked").value,name=$("name").value.trim(),phone=$("phone").value.replace(/[\s-]/g,"");if(!khSettings().services.includes(service))return showErr("Please choose a service from the list. / তালিকা থেকে সার্ভিস বেছে নিন।");if(!selDate||!selTime)return showErr("Please select date and time. / তারিখ ও সময় বেছে নিন।");if(name.length<3)return showErr("Please enter your full name. / পুরো নাম লিখুন।");if(!/^\+[0-9]{8,15}$/.test(phone))return showErr("Please enter a valid WhatsApp number with country code. / কান্ট্রি কোডসহ সঠিক WhatsApp নম্বর লিখুন।");if(!$("consent").checked)return showErr("Privacy consent is required. / প্রাইভেসি সম্মতি আবশ্যক।");const slot=khSlots(selDate).find(s=>s.time===selTime);if(!slot||slot.disabled)return showErr("This time slot is no longer available. / এই সময়টি আর খালি নেই।");const city=document.querySelector("input[name=city]:checked").value;const b={ref:khRef(),service,type,city:type==="Office Visit"?city:"",branch:type==="Office Visit"?$("branch").value:"",date:selDate,time:selTime,name,phone,message:$("msg").value.trim(),status:"Pending",consultant:"Unassigned",notes:"",createdAt:new Date().toISOString(),history:[{status:"Pending",at:new Date().toISOString()}]};const all=khBookings();all.unshift(b);khSaveBookings(all);lastBooking=b;$("form").style.display="none";$("success").style.display="block";$("sRef").textContent=b.ref;$("trackLink").href="track.html?ref="+encodeURIComponent(b.ref);$("sDetails").innerHTML=[["Name",b.name],["Service",b.service],["Consultation",b.type],["Branch",b.branch||"-"],["Date",b.date],["Time",fmtTime(b.time)+" (Asia/Riyadh)"],["Status","Pending Confirmation"]].map(x=>`<div><span>${x[0]}</span><b>${khEsc(x[1])}</b></div>`).join("");window.scrollTo({top:0,behavior:"smooth"})});
-function downloadSummary(){if(!lastBooking)return;const b=lastBooking,text=`KH DREAM SERVICES LTD\nAppointment Booking Summary\n\nReference: ${b.ref}\nName: ${b.name}\nWhatsApp: ${b.phone}\nService: ${b.service}\nConsultation: ${b.type}\nBranch: ${b.branch||"-"}\nDate: ${b.date}\nTime: ${fmtTime(b.time)} (Asia/Riyadh)\nStatus: Pending Confirmation\n`;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/plain"}));a.download=b.ref+".txt";a.click()}
-cityChange();renderCal();renderSlots();khSetLang(khLang());
+$("services").innerHTML=khSettings().services.map(s=>`<option value="${khEsc(s)}">`).join("");$("serviceSearch").value="Investor License";
+function branches(){const city=document.querySelector('input[name=city]:checked').value;const list=KH_BRANCHES.filter(b=>b.city===city);$("branch").innerHTML=list.map(b=>`<option value="${khEsc(b.name)}">${khEsc(b.name)}</option>`).join("");branchInfo()}
+function branchInfo(){const b=KH_BRANCHES.find(x=>x.name===$("branch").value);$("branchInfo").textContent=b?b.address+" • "+b.phone:""}
+function typeChange(){$("locBox").style.display=document.querySelector('input[name=type]:checked').value==="Office Visit"?"block":"none"}
+function dateInit(){const t=new Date(khTodayRiyadh()+"T12:00:00");t.setDate(t.getDate()+1);let d=t.toISOString().slice(0,10);if(t.getDay()===5){t.setDate(t.getDate()+1);d=t.toISOString().slice(0,10)}$("date").min=d;$("date").value=d;times()}
+function times(){const d=$("date").value;if(!d)return;const day=new Date(d+"T12:00:00").getDay();if(day===5){$("time").innerHTML='<option value="">Friday - Closed / শুক্রবার বন্ধ</option>';return}$("time").innerHTML=khSlots(d).map(s=>`<option value="${s.time}" ${s.disabled?"disabled":""}>${khFmtTime(s.time)}${s.disabled?" (Full)":""}</option>`).join("")}
+document.querySelectorAll('input[name=city]').forEach(r=>r.onchange=branches);document.querySelectorAll('input[name=type]').forEach(r=>r.onchange=typeChange);$("branch").onchange=branchInfo;$("date").onchange=times;
+let last=null;
+$("form").addEventListener("submit",e=>{e.preventDefault();const err=$("err");const fail=m=>{err.textContent=m;err.style.display="block"};err.style.display="none";
+const name=$("name").value.trim(),phone=$("phone").value.trim(),service=$("serviceSearch").value.trim(),type=document.querySelector('input[name=type]:checked').value,date=$("date").value,time=$("time").value;
+if(name.length<3)return fail("Please enter your full name. / পুরো নাম দিন।");
+if(phone.replace(/\D/g,"").length<9)return fail("Please enter a valid contact number. / সঠিক নম্বর দিন।");
+if(!khSettings().services.includes(service))return fail("Please choose a service from the list. / তালিকা থেকে সার্ভিস বেছে নিন।");
+if(!date||new Date(date+"T12:00:00").getDay()===5)return fail("Friday is closed. Choose another date. / শুক্রবার বন্ধ, অন্য তারিখ বেছে নিন।");
+if(!time)return fail("Please select a time. / সময় বেছে নিন।");
+if(!$("consent").checked)return fail("Privacy consent is required. / প্রাইভেসি সম্মতি প্রয়োজন।");
+const slot=khSlots(date).find(s=>s.time===time);if(slot&&slot.disabled)return fail("This time slot is full. Choose another time. / এই সময় পূর্ণ, অন্য সময় বেছে নিন।");
+const city=type==="Office Visit"?document.querySelector('input[name=city]:checked').value:"";const branch=type==="Office Visit"?$("branch").value:"";
+last={ref:khRef(),name,phone,service,type,city,branch,date,time,notes:$("notes").value.trim(),status:"Pending",consultant:"Unassigned",created:new Date().toISOString()};
+const all=khBookings();all.unshift(last);khSaveBookings(all);
+$("form").style.display="none";$("success").style.display="block";$("trackLink").href="track.html?ref="+encodeURIComponent(last.ref);
+$("sDetails").innerHTML=[["Booking Reference",last.ref],["Name",name],["Service",service],["Consultation",type],["Branch",branch||"-"],["Date",date],["Time",khFmtTime(time)+" (Asia/Riyadh)"],["Status","Pending Confirmation"]].map(x=>`<div><span>${x[0]}</span><b>${khEsc(x[1])}</b></div>`).join("");scrollTo({top:0,behavior:"smooth"})});
+$("download").onclick=()=>{if(!last)return;const txt=`KH DREAM SERVICES LTD\nAppointment Summary\nReference: ${last.ref}\nName: ${last.name}\nPhone: ${last.phone}\nService: ${last.service}\nType: ${last.type}\nBranch: ${last.branch||"-"}\nDate: ${last.date}\nTime: ${khFmtTime(last.time)} (Asia/Riyadh)\nStatus: Pending Confirmation`;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/plain"}));a.download=last.ref+".txt";a.click()};
+branches();typeChange();dateInit();khApplyTheme(khTheme());khSetLang(khLang());
 </script></body></html>
